@@ -2,7 +2,7 @@
 Initial proposal
 
 # Motivation
-Within an http request, the query string can contain personal identifiable data. If the query string is available to an unauthorised user (e.g. within log files, on proxy servers, in browser history) they may be able to identify the patient and hence triangulate further information about the individual. For example, consider:
+Within an http request, the query string can contain personal identifiable data. If the query string is available to an unauthorised user (_e.g._ within log files, on proxy servers, in browser history) they may be able to identify the patient and hence triangulate further information about the individual. For example, consider:
 
    `https://sider.nhs.uk/fhir/Patient?family=Smith&birthdate=1971-01-01`
 
