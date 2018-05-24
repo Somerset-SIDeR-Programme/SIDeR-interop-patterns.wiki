@@ -9,4 +9,4 @@
 
 # Security patterns
 * [Query string encryption](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/query-string-encryption)
-* [API token](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/api-token)
+* [API key](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/api-token)
