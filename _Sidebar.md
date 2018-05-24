@@ -1,3 +1,5 @@
+* [Home](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/home)
+
 # Interoperability patterns
 * [Contextual launch](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/contextual-launch)
 * [Notification](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/notification)
