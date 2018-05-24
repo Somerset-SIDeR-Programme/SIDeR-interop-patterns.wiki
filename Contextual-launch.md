@@ -8,9 +8,9 @@ An application can be configured to launch another system within the context of 
 
 For example, a browser launched to the url:
 
-   `https://sider.nhs.uk/app/Patient?identifier=https://fhir.nhs.uk/Id/nhs-number|4123456789`
+   `https://sider.nhs.uk/app/Patient?identifier=https://fhir.nhs.uk/Id/nhs-number|4123456789&location=https://fhir.nhs.uk/Id/ods-organization-code|A12345&practioner=https://sider.nhs.uk/auth|doctor@nhs.net`
 
-would open on a screen displaying information for the patient with NHS number `4123456789`.
+would open on a screen displaying information for the patient with NHS number `4123456789`, appropriate for `A12345` and `doctor@nhs.net`.
 
 # Questions
 
