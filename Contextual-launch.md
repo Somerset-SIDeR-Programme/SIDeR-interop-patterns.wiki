@@ -14,8 +14,6 @@ would open on a screen displaying information for the patient with NHS number `4
 
 # Questions
 
-## Encryption algorithm
-Which algorithm? RSA?
 
 # Implementation
 
@@ -26,12 +24,24 @@ patient | [token](https://www.hl7.org/fhir/search.html#token) | The identifier f
 location | [token](https://www.hl7.org/fhir/search.html#token) | The organisation or site of the practitioner launching the  app 
 practitioner | [token](https://www.hl7.org/fhir/search.html#token) | The identity of the practitioner launching the app 
 
-Implementations must support:
-- `patient` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
-- `location` parameter where system=`https://fhir.nhs.uk/Id/ods-organization-code`
+Implementations must:
+- reject requests where `location` and `practitioner` parameters are missing or unrecognised
+- support `patient` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
+- support `location` parameter where system=`https://fhir.nhs.uk/Id/ods-organization-code`
 
 Implementations may support:
 - `patient` parameter with other systems, subject to local agreement
 - `location` parameter where system=`https://fhir.nhs.uk/Id/ods-site-code`
 - `location` parameter with other systems, subject to local agreement
-- additional parameters as necessary for best UX, subject to local agreement
+- additional parameters as necessary for best UX, subject to local agreement.
+
+## Display
+- System must only display information relevant to the practitioner and location
+- If practitioner and/or location are invalid, system must display an error message. System may then direct user to a logon screen if appropriate.
+- System must display information relevant to the patient, including a banner containing sufficient information to allow user to verify that correct patient is displayed. Patient banner should follow [NHS CUI guidelines](https://digital.nhs.uk/data-and-information/information-standards/common-user-interface-cui).
+- If patient cannot be found, system must display an error message. System may then direct user to a search screen if appropriate.
+
+## Security
+For production systems:
+- [Query string encryption](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/query-string-encryption)
+- [API token](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/api-token)
