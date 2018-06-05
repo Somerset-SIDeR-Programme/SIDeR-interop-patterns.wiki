@@ -1,0 +1,35 @@
+# Maturity
+Initial proposal
+
+# Motivation
+Patient information is held within a number of information systems across the health and care system. These systems fill different roles, but each should proactively information with other systems. 
+
+Systems are connected using a publish-subscribe model.
+
+For example, when a patient record is created within a care plan system (the Publisher), a DocumentReference in JSON format is PUT to the url: `https://sider.nhs.uk/msg/DocumentReference/123`. The receiving system (the Subscriber) acts on the information by adding a flag to a local patient record.
+
+# Questions
+
+
+# Implementation
+## Publisher
+Publisher must:
+- provide a mechanism to re-send the resource in the event of transient failure to send AND a mechanism to notify system administrators in the event of persistent failure to send.
+
+Publisher does not need to use a FHIR Subscription resource directly within the implementation, though these may be used to specify the Subscription.
+
+Publisher must:
+- support multiple Subscriptions applying to the same resource
+
+Publisher may:
+- transform resources prior to publishing (_e.g._ to pseudonymise data) 
+
+## Subscriber
+Subscribers implement a [FHIR REST hook endpoint](https://www.hl7.org/fhir/subscription.html#2.46.6.1) that accepts PUT requests containing a FHIR resource.
+
+Subscriber must:
+- meet the requirements of a FHIR [update operation](https://www.hl7.org/fhir/http.html#update)
+- be tolerant to an update being posted more than once
+
+## Security
+- message will be sent via HTTPS  
