@@ -11,7 +11,7 @@ Patient information is held within a number of information systems across the he
 Server exposes a FHIR [DocumentReference](https://www.hl7.org/fhir/documentreference.html) [search](https://www.hl7.org/fhir/search.html) operation
 
 
-For example, a request to `https://sider.nhs.uk/docs/DocumentReference?patient.identifier=https://fhir.nhs.uk/Id/nhs-number|4123456789` returns a Bundle of relevant DocumentReferences.
+For example, a request to `https://sider.nhs.uk/docs/DocumentReference?patient.identifier=https://fhir.nhs.uk/Id/nhs-number|4123456789` returns a Bundle of relevant DocumentReferences. These allow the consumer to present a list of relevant information sources and provide the location from which an authenticated and authorised client can retrieve the record.
  
 ## Search parameters
 Name | Type | Description 
