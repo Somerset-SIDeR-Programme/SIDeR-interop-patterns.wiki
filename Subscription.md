@@ -30,5 +30,7 @@ Subscriber must:
 - be tolerant to receiving the same resource more than once
 - respect any versioning information in resource in case changes arrive out of sequence
 
+A [reference implementation](https://github.com/BlackPearSw/fhir-stu3-subscription-resthook) has been provided to facilitate development.
+
 ## Security
 - message will be sent via HTTPS
