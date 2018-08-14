@@ -13,10 +13,7 @@ For example, a browser launched to the url:
 would open on a screen displaying information for the patient with NHS number `4123456789`, appropriate for `A12345` and `doctor@nhs.net`.
 
 # Questions
-Can we introduce a parameter that advises the launched application to not switch patient context following launch?
-This is req of system that has been launched.
-
-
+-
 
 # Implementation
 
