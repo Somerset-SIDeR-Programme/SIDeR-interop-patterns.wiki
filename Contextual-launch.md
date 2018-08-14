@@ -14,6 +14,9 @@ would open on a screen displaying information for the patient with NHS number `4
 
 # Questions
 Can we introduce a parameter that advises the launched application to not switch patient context following launch?
+This is req of system that has been launched.
+
+
 
 # Implementation
 
