@@ -43,6 +43,7 @@ Implementations may support:
 - If practitioner and/or location are invalid, system must display an error message. System may then direct user to a logon screen if appropriate.
 - System must display information relevant to the patient, including a banner containing sufficient information to allow user to verify that correct patient is displayed. Patient banner should follow [NHS CUI guidelines](https://digital.nhs.uk/data-and-information/information-standards/common-user-interface-cui).
 - If patient cannot be found, system must display an error message. System may then direct user to a search screen if appropriate.
+- System must not allow user to change context (e.g. change patient) if it has been launched in context.
 
 ## Security
 For production systems:
