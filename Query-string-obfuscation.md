@@ -42,7 +42,7 @@ If the service cannot expand the `enc` key within the query string, it will retu
 If the app cannot expand the `enc` key within the query string, it will display an error message to the user.
 
 # Reference implementation
-A reference implementation will be provided, including a set of test cases of plaintext/ciphtertext query strings
+A reference implementation will be provided, including a set of test cases of plaintext/ciphertext query strings
 
 
 
