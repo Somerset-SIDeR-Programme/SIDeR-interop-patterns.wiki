@@ -4,7 +4,7 @@
 * [Contextual launch](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/contextual-launch)
 * [Subscription](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/subscription)
 * [Record location and retrieval](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/record-locate-retrieve)
-* [Resolve local identifier](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/resolve-local-identifiers)
+* [Resolve local identifier](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/resolve-local-identifier)
 
 # Architectural patterns
 
