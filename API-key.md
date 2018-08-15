@@ -7,7 +7,7 @@ All interoperability must be authenticated and authorised so that only relevant 
 Where interoperability is a B2B interaction between trusted partners there is option to use an API key that has been securely shared between the partners 
 
 # Questions
-? If we send the api-key via url then do we also need to encrypt the query string?
+-
 
 # Implementation
 API key can be transmitted in more than one way, according to the capabilities of the systems:
