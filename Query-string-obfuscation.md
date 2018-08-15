@@ -8,7 +8,7 @@ Within an http request, the query string can contain personal identifiable data.
 
 By obfuscating the query string, the requestor can reduce the risk of a malicious actor bypassing the system by altering parameters. For example:
 
-   `https://sider.nhs.uk/fhir/Patient?enc=LKJHADF8HGL2398ADFJDFKDF456`
+   `https://sider.nhs.uk/fhir/Patient?enc=akeyid|LKJHADF8HGL2398ADFJDFKDF456`
 
 # Questions
 ## Encryption algorithm
@@ -18,12 +18,12 @@ Which algorithm? RSA?
 ## All endpoints
 The endpoint must only respond to https, with encryption meeting or exceeding NHS cryptographic standards (TLS1.1, TLS1.2, 256bit keys).
 
-The endpoint should handle the request using a query with the `enc` key replaced with the decrypted key|value pairs. For the example above, a request to `https://sider.nhs.uk/fhir/Patient?enc=akeyid:LKJHADF8HGL2398ADFJDFKDF456` should be handled as if it were a request to `https://sider.nhs.uk/fhir/Patient?family=Smith&birthdate=1971-01-01`.
+The endpoint should handle the request using a query with the `enc` key replaced with the decrypted key/value pairs. For the example above, a request to `https://sider.nhs.uk/fhir/Patient?enc=akeyid|LKJHADF8HGL2398ADFJDFKDF456` should be handled as if it were a request to `https://sider.nhs.uk/fhir/Patient?family=Smith&birthdate=1971-01-01`.
 
-The endpoint should retain all other key|value pairs within the query. For example, `https://sider.nhs.uk/fhir/Patient?enc=akeyid:LKJHADF8HGL2398ADFJDFKDF456&_count=5` should be handled as `https://sider.nhs.uk/fhir/Patient?family=Smith&birthdate=1971-01-01&_count=5`.
+The endpoint should retain all other key/value pairs within the query. For example, `https://sider.nhs.uk/fhir/Patient?enc=akeyid|LKJHADF8HGL2398ADFJDFKDF456&_count=5` should be handled as `https://sider.nhs.uk/fhir/Patient?family=Smith&birthdate=1971-01-01&_count=5`.
 
 ## Algorithm
-TBD
+AES256
 
 ## Key distribution
 Keys will be distributed privately amongst project partners.
