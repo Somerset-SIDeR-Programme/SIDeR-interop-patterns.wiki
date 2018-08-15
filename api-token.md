@@ -10,4 +10,4 @@ Where a business to business relationship exists between organisations it may be
 ## Search parameters
 Name | Type | Description 
 -----|------|------------
-apikey | [string](https://www.hl7.org/fhir/search.html#string) | The API key issued to the organisation
+x-api-key | [string](https://www.hl7.org/fhir/search.html#string) | The API key issued to the organisation
