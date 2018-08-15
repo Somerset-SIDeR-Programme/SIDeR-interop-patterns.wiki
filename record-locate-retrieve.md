@@ -1,4 +1,11 @@
-TODO
+# Maturity
+Initial proposal
+
+# Motivation
+
+# Questions
+
+# Implementation
 
 ### Matching information
 
