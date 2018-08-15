@@ -8,5 +8,5 @@
 # Architectural patterns
 
 # Security patterns
-* [Query string obfuscation](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/query-string-encryption)
+* [Query string obfuscation](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/query-string-obfuscation)
 * [API key](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/api-token)
