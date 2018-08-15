@@ -1,5 +1,5 @@
 # Maturity
-Initial proposal
+Draft Standard for Trial Use
 
 # Motivation
 Patient information is held within a number of information systems across the health and care system. These systems fill different roles, but each proactively send relevant information to other systems using a publish-subscribe model.
