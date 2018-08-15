@@ -20,9 +20,9 @@ would open on a screen displaying information for the patient with NHS number `4
 ## Search parameters
 Name | Type | Description 
 -----|------|------------
-patient | [token](https://www.hl7.org/fhir/search.html#token) | The identifier for a patient  
-location | [token](https://www.hl7.org/fhir/search.html#token) | The organisation or site of the practitioner launching the  app 
-practitioner | [token](https://www.hl7.org/fhir/search.html#token) | The identity of the practitioner launching the app 
+patient | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) for the patient  
+location | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) of the organisation or site of the practitioner launching the  app 
+practitioner | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) of the practitioner launching the app 
 
 Implementations must:
 - reject requests where `location` and `practitioner` parameters are missing or unrecognised
