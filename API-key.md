@@ -7,7 +7,7 @@ All interoperability must be authenticated and authorised so that only relevant 
 Where interoperability is a B2B interaction between trusted partners there is option to use an API key that has been securely shared between the partners 
 
 # Questions
--
+For some use cases (e.g. contextual launch) we know the practitioner. Can we implement similar capability for other use cases (e.g. web service end points)?
 
 # Implementation
 API key can be transmitted in more than one way, according to the capabilities of the systems:
