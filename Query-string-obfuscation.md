@@ -11,10 +11,17 @@ By obfuscating the query string, the requestor can reduce the risk of a maliciou
    `https://sider.nhs.uk/fhir/Patient?enc=akeyid|LKJHADF8HGL2398ADFJDFKDF456`
 
 # Questions
-## Encryption algorithm
-Which algorithm? RSA?
+-
 
 # Implementation
+## Requestor
+The requestor must provide a query string parameter in the format:
+`enc=<keyname>|<encryptedstring>`, where:
+- `keyname` is the unique name of the encryption key. The requestor is responsible for choosing a key understood by the endpoint.
+- `encryptedstring` is a query string that has been encrypted using the encryption key
+
+Only one `enc` parameter is permitted.
+
 ## All endpoints
 The endpoint must only respond to https, with encryption meeting or exceeding NHS cryptographic standards (TLS1.1, TLS1.2, 256bit keys).
 
@@ -34,7 +41,8 @@ If the service cannot expand the `enc` key within the query string, it will retu
 ## App endpoints
 If the app cannot expand the `enc` key within the query string, it will display an error message to the user.
 
- 
+# Reference implementation
+A reference implementation will be provided, including a set of test cases of plaintext/ciphtertext query strings
 
 
 
