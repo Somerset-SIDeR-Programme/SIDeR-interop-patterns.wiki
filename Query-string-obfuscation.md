@@ -26,7 +26,7 @@ The endpoint should retain all other key|value pairs within the query. For examp
 TBD
 
 ## Key distribution
-Keys will be distributed manually amongst project partners.
+Keys will be distributed privately amongst project partners.
 
 ## Service endpoints
 If the service cannot expand the `enc` key within the query string, it will return `400 Bad request`.
