@@ -13,4 +13,9 @@
 * [API key](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/api-key)
 
 # Use cases
+* [EPaCCs & SPN](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/use-case-epaccs-spn)
+* [ADT & Referral Alerts](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/use-case-adt-referral)
+* [SIDeR Shared Care Record](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/use-case-shared-care-record)
+* [Home First](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/home-first)
+
 * [Mapping](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/use-case-map)
