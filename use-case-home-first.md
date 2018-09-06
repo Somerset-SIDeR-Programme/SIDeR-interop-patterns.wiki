@@ -7,7 +7,7 @@ TO BE ELABORATED
  
 System           | Contextual launch | Subscription | Record location and retrieval | Resolve local identifier 
 -----------------|-------------------|--------------|-------------------------------|-------------------------
-Black Pear eSP   | App               | Publisher    | (Repository)                  |
+Black Pear eSP   | App               | Publisher (DocumentReference)   | (Repository)                  |
 Advanced Adastra | | | |
 EMIS Web         | | | |
 Northgate AIS    | | | |
@@ -15,7 +15,7 @@ Liquid Logic LCS | | | |
 Servelec Rio     | | | |
 Servelec Oceano  | | | |
 Iaptus           | | | |
-Intersystems TIE |                   | Subscriber   | |
+Intersystems TIE |                   | Subscriber (rest-hook) | |
 
 # Other interoperability
 
