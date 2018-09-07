@@ -1,5 +1,5 @@
 # Context
-TO BE ELABORATED
+![UML Use case diagram for ePaCCS & SPN](https://raw.githubusercontent.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/master/Use%20case-ePaCCS%20%26%20SPN.png)
 
 - ePaCCS - electronic Palliative Care Coordination System
 - SPN - Special Patient Notes
@@ -8,7 +8,7 @@ TO BE ELABORATED
  
 System           | Contextual launch | Subscription | Record location and retrieval | Resolve local identifier 
 -----------------|-------------------|--------------|-------------------------------|-------------------------
-Black Pear eSP   | App               | Publisher (DocumentReference)   | (Repository)                  |
+Black Pear eSP   | App | Publisher (DocumentReference)   | (Repository)                  |
 Advanced Adastra | | | |
 EMIS Web         | | | |
 Northgate AIS    | | | |
@@ -16,7 +16,8 @@ Liquid Logic LCS | | | |
 Servelec Rio     | | | |
 Servelec Oceano  | | | |
 Iaptus           | | | |
-Intersystems TIE |                   | Subscriber (rest-hook) | |
+Intersystems TIE | | Subscriber (rest-hook) | |
+NHSmail          | | Subscriber (secure-email) | |
 
 # Other interoperability
 
