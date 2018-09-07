@@ -11,7 +11,7 @@ By obfuscating the query string, the requestor can reduce the risk of a maliciou
    `https://sider.nhs.uk/fhir/Patient?enc=akeyid|LKJHADF8HGL2398ADFJDFKDF456`
 
 # Questions
--
+- AES256 meets standards but generates relatively long URLs. Will this create a problem?
 
 # Implementation
 ## Requestor
