@@ -4,9 +4,9 @@ Initial proposal
 # Motivation
 Within an http request, the query string can contain personal identifiable data. If the query string is available to an unauthorised user (_e.g._ within log files, on proxy servers, in browser history) they may be able to identify the patient and hence triangulate further information about the individual. For example, consider:
 
-   `https://sider.nhs.uk/fhir/Patient?family=Smith&birthdate=1971-01-01`
+   `https://sider.nhs.uk/fhir/Patient?family=Smith&birthdate=1971-01-01&hiv-positive=true`
 
-By obfuscating the query string, the requestor can reduce the risk of a malicious actor bypassing the system by altering parameters. For example:
+As the query string is visible within a browser a malicious actor could change the query string to view other details. By obfuscating the query string, the requestor can reduce the risk of a malicious actor bypassing the system by altering parameters. For example:
 
    `https://sider.nhs.uk/fhir/Patient?enc=akeyid|LKJHADF8HGL2398ADFJDFKDF456`
 
