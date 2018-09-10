@@ -13,7 +13,7 @@ For example, a browser launched to the url:
 would open on a screen displaying information for the patient with NHS number `4123456789`, appropriate for `A12345` and `doctor@nhs.net`.
 
 # Questions
--
+- URL can be replayed - should it include a timestamp or TTL so that replay attacks can be prevented? i.e. context includes a When as well as Who/Where
 
 # Implementation
 
