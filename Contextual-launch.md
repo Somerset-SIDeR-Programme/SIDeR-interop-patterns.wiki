@@ -44,5 +44,5 @@ Implementations may support:
 
 ## Security
 For production systems:
-- [Query string encryption](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/query-string-encryption)
+- [Query string obfuscation](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/query-string-obfuscation)
 - [API token](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/api-token)
