@@ -7,7 +7,7 @@ Patient information is held within a number of information systems across the he
 For example, when a patient record is created within a care plan system (the Publisher), a DocumentReference in JSON format is PUT to the url: `https://sider.nhs.uk/msg/DocumentReference/123`. The receiving system (the Subscriber) acts on the information by adding a flag to a local patient record.
 
 # Questions
-None
+- Given that users will occasionally trace patients to the wrong NHS number, is there an additional way to identify the patient other than by NHS number?
 
 # Implementation
 ## Publisher
