@@ -13,8 +13,7 @@ For example, a browser launched to the url:
 would open on a screen displaying information for the patient with NHS number `4123456789`, appropriate for `A12345` and `doctor@nhs.net`.
 
 # Questions
-- URL can be replayed - should it include a timestamp or TTL so that replay attacks can be prevented? i.e. context includes a When as well as Who/Where
-- 
+- URL can be replayed - should it include a timestamp or TTL so that replay attacks can be prevented? i.e. context includes a When as well as Who/Where 
 
 # Implementation
 
@@ -41,7 +40,7 @@ Implementations may support:
 - If practitioner and/or location are invalid, system must display an error message. System may then direct user to a logon screen if appropriate.
 - System must display information relevant to the patient, including a banner containing sufficient information to allow user to verify that correct patient is displayed. Patient banner should follow [NHS CUI guidelines](https://digital.nhs.uk/data-and-information/information-standards/common-user-interface-cui).
 - If patient cannot be found, system must display an error message.
-- System must not allow user to change context (e.g. change patient) if it has been launched in context.
+- System must not allow user to change context (practitioner, location, patient) if it has been launched in context.
 
 ## Security
 For production systems:
