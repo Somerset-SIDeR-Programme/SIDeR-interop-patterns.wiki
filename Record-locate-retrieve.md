@@ -18,6 +18,8 @@ Name | Type | Description
 patient.identifier | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) for the patient  
 status | [token](https://www.hl7.org/fhir/search.html#token) | current | superseded | entered-in-error
 
+Audit - data provider is responsible
+
 Implementations must:
 - support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
 - support `status` parameter with value `current`
