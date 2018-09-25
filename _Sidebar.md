@@ -12,6 +12,7 @@
 # Security patterns
 * [Query string obfuscation](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/query-string-obfuscation)
 * [API key](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/api-key)
+* [Audit](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/audit)
 
 # Use cases
 * [EPaCCs & SPN](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/use-case-epaccs-spn)
