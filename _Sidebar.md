@@ -7,6 +7,7 @@
 * [Resolve local identifier](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/resolve-local-identifier)
 
 # Architectural patterns
+* [Federated MPI](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/federated-mpi)
 
 # Security patterns
 * [Query string obfuscation](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/query-string-obfuscation)
