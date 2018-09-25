@@ -26,12 +26,12 @@ A52|Cancel Leave of Absence for a patient||X
 A53|Cancel patient returns from a Leave of Absence||X
 
 # Questions
-Organisations publish to firehose
-Subscription and each org filters and uses data as needed
-HLv2 or FHIR?
-SIDeR wide agreement on which messages to send
-SIDeR wide status repo not in phase 1
-How is Death notified?
+- Organisations publish to firehose
+- Subscription and each org filters and uses data as needed
+- HLv2 or FHIR?
+- SIDeR wide agreement on which messages to send
+- SIDeR wide status repo not in phase 1
+- How is Death notified?
 
 TO BE ELABORATED
 
