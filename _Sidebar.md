@@ -16,6 +16,6 @@
 
 # Use cases
 * [EPaCCs & SPN](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/use-case-epaccs-spn)
-* [ADT & Referral Alerts](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/use-case-adt-referral)
+* [ADD & Referral Alerts](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/use-case-add-referral)
 * [SIDeR Shared Care Record](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/use-case-shared-care-record)
 * [Home First](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/use-case-home-first)
