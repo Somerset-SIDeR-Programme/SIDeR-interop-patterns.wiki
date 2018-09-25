@@ -3,9 +3,9 @@ Initial proposal
 
 # Motivation
 All record access must be audited so that the following purposes can be supported:
-•	to enable and support investigations, _e.g._ into system misuse
-•	to monitor whether access controls are operating as intended
-•	in support of the Care Record Guarantee, to enable fulfilment of requests from patients as to who has accessed or modified their Sensitive Personal Data or Personal Data; when that access or modification occurred and the nature of the information output (that is, displayed or printed).
+-	to enable and support investigations, _e.g._ into system misuse
+-	to monitor whether access controls are operating as intended
+-	in support of the Care Record Guarantee, to enable fulfilment of requests from patients as to who has accessed or modified their Sensitive Personal Data or Personal Data; when that access or modification occurred and the nature of the information output (that is, displayed or printed).
 
 # Questions
 - Is there a requirement for partners to implement a consistent AuditEvent API so that other partners can query their audit trail?
