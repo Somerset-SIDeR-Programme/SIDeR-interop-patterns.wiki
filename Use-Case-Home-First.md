@@ -3,23 +3,22 @@
 
 # SIDeR interoperability patterns & roles
  
-System           | Contextual launch | Subscription | Record location and retrieval | Resolve local identifier 
+Organisation     | Contextual launch | Subscription | Record location and retrieval | Resolve local identifier 
 -----------------|-------------------|--------------|-------------------------------|-------------------------
-Black Pear eSP   | | Publisher (Binary) | |
-Advanced Adastra | | | |
-EMIS Web         | | | |
-Northgate AIS    | | | |
-Liquid Logic LCS | | | |
-Servelec Rio     | | | |
-Servelec Oceano  | | | |
-Iaptus           | | | |
-Intersystems TIE | | | |
-NHSmail          | | Subscriber (secure-email) | |
+BPS | App [eSP] | Publisher (Binary) [eSP]  |  |
+DD | | |
+GP | | |
+SCC | | | |
+SOMPar | | Subscriber (secure-email) [NHSMail] | |
+YDH | | | |
+MPH | | | |
+SMH | | | |
+SWAS | | | |
 
 # Other interoperability
 
-Provider          | Consumer         | Description 
-------------------|------------------|------------
-NHS PDS           | Black Pear eSP   | Patient lookup via SMSP
- 
+Organisation | Provider | Consumer         | Description 
+-------------|----------|------------------|------------
+YDH | NHS PDS | Black Pear eSP   | Patient lookup via SMSP
+MPH | NHS PDS | Black Pear eSP   | Patient lookup via SMSP 
  
