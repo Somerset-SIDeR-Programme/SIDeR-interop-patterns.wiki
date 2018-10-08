@@ -16,8 +16,10 @@ would open on a screen displaying information for the patient with NHS number `4
 - URL can be replayed - should it include a timestamp or TTL so that replay attacks can be prevented? i.e. context includes a When as well as Who/Where 
 
 # Implementation
+## App
+App is the web application launched in context.
 
-## Search parameters
+### Search parameters
 Name | Type | Description 
 -----|------|------------
 patient | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) for the patient  
@@ -35,12 +37,15 @@ Implementations may support:
 - `location` parameter with other systems, subject to local agreement
 - additional parameters as necessary for best UX, subject to local agreement.
 
-## Display
+### Display
 - System must only display information relevant to the practitioner and location
 - If practitioner and/or location are invalid, system must display an error message. System may then direct user to a logon screen if appropriate.
 - System must display information relevant to the patient, including a banner containing sufficient information to allow user to verify that correct patient is displayed. Patient banner should follow [NHS CUI guidelines](https://digital.nhs.uk/data-and-information/information-standards/common-user-interface-cui).
 - If patient cannot be found, system must display an error message.
 - System must not allow user to change context (practitioner, location, patient) if it has been launched in context.
+
+## Launcher
+Launcher is the system determining the context and launching the app
 
 ## Security
 For production systems:
