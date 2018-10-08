@@ -6,18 +6,18 @@
 
 # SIDeR interoperability patterns & roles
  
-System           | Contextual launch | Subscription | Record location and retrieval | Resolve local identifier 
------------------|-------------------|--------------|-------------------------------|-------------------------
-Black Pear eSP   | App | Publisher (DocumentReference)   | (Repository)                  |
-Advanced Adastra | | | |
-EMIS Web         | | | |
-Northgate AIS    | | | |
-Liquid Logic LCS | | | |
-Servelec Rio     | | | |
-Servelec Oceano  | | | |
-Iaptus           | | | |
-Intersystems TIE | | Subscriber (rest-hook) | |
-NHSmail          | | Subscriber (secure-email) | |
+System           | Organisation | Contextual launch | Subscription | Record location and retrieval | Resolve local identifier 
+-----------------|--------------|-------------------|--------------|-------------------------------|-------------------------
+Black Pear eSP   | | App | Publisher (DocumentReference)   | (Repository)                  |
+Advanced Adastra | Devon Doctors | | | |
+EMIS Web         | GPs | | | |
+Northgate AIS    | Somerset CC | | | |
+Liquid Logic LCS | Somerset CC | | | |
+Servelec Rio     | SOMPar | | | |
+Servelec Oceano  | SOMPar | | | |
+Iaptus           | SOMPar | | | |
+Intersystems TIE | SOMPar, YDH, Musgrove| | Subscriber (rest-hook) | |
+NHSmail          | | | Subscriber (secure-email) | |
 
 # Other interoperability
 
