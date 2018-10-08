@@ -2,23 +2,21 @@
 ![UML Use case diagram for SIDeR Shared care record](https://raw.githubusercontent.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/master/Use%20case-Shared%20Care%20Record.png)
 
 # SIDeR interoperability patterns & roles
- 
-System           | Contextual launch | Subscription | Record location and retrieval | Resolve local identifier 
+
+Organisation     | Contextual launch | Subscription | Record location and retrieval | Resolve local identifier 
 -----------------|-------------------|--------------|-------------------------------|-------------------------
-Black Pear eSP   | App               |              | Client                        |
-Advanced Adastra | | | |
-EMIS Web         | | | Provider (?pyrusConnect) |
-Northgate AIS    | | | TBC |
-Liquid Logic LCS | | | TBC |
-Servelec Rio     | | | TBC |
-Servelec Oceano  | | | TBC |
-Iaptus           | | | TBC |
-Intersystems TIE | | | TBC |
+BPS | App [eSP] | | Client [eSP], Repository [eSP] |
+DD | | |
+GP | | Repository [pyrusConnect]  |
+SCC | | Repository [Northgate AIS]  | |
+SOMPar | Launcher [Rio, Oceanus, Iaptus] | Repository [TIE] | |
+YDH | Launcher (TrakCare) | Repository [TIE] | |
+MPH | Launcher (Maxims) | Repository [TIE] | |
+SMH | | | |
+SWAS | | | |
 
 # Other interoperability
 
-Provider          | Consumer         | Description 
-------------------|------------------|------------
-
- 
- 
+Organisation | Provider          | Consumer         | Description 
+-------------|------------------|------------------|------------
+GPs | EMIS Web          | Black Pear eSP   | Pyrusium runs eSP App in context of current EMIS Web session
