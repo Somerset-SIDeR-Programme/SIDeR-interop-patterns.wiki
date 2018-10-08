@@ -10,6 +10,7 @@ Organisation     | Contextual launch | Subscription | Record location and retrie
 -----------------|-------------------|--------------|-------------------------------|-------------------------
 BPS | App [eSP] | Publisher (DocumentReference) [eSP]  | Repository |
 DD | | |
+GP | | |
 SCC | | | |
 SOMPar | Launcher [Rio, Oceanus, Iaptus] | Subscriber (rest-hook) [TIE] | |
 YDH | Launcher (TrakCare) | Subscriber (rest-hook) [TIE] | |
