@@ -5,7 +5,7 @@
  
 Organisation     | Contextual launch | Subscription | Record location and retrieval | Resolve local identifier 
 -----------------|-------------------|--------------|-------------------------------|-------------------------
-BPS | App [eSP] | Publisher (Binary) [eSP]  |  |
+BPS | | Publisher (Binary) [eSP]  |  |
 DD | | |
 GP | | |
 SCC | | | |
