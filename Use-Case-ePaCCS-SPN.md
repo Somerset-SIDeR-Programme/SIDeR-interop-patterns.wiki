@@ -14,7 +14,7 @@ GP | | |
 SCC | | | |
 SOMPar | Launcher [Rio, Oceanus, Iaptus] | Subscriber (rest-hook) [TIE] | |
 YDH | Launcher (TrakCare) | Subscriber (rest-hook) [TIE] | |
-MPH | Launcher (Maxims) | Subscriber (rest-hook) [TIE] | |
+MPH | Launcher (Maxims, ePro) | Subscriber (rest-hook) [TIE] | |
 SMH | | Subscriber (secure-email) [NHSmail] | |
 SWAS | | Subscriber (secure-email) [NHSmail] | |
 
