@@ -11,7 +11,7 @@ GP | | Repository [pyrusConnect]  |
 SCC | | Repository [Northgate AIS]  | |
 SOMPar | Launcher [Rio, Oceanus, Iaptus] | Repository [TIE] | |
 YDH | Launcher (TrakCare) | Repository [TIE] | |
-MPH | Launcher (Maxims) | Repository [TIE] | |
+MPH | Launcher (Maxims, ePro) | Repository [TIE] | |
 SMH | | | |
 SWAS | | | |
 
