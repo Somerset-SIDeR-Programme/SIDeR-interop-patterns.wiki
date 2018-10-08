@@ -8,7 +8,7 @@
  
 System           | Organisation | Contextual launch | Subscription | Record location and retrieval | Resolve local identifier 
 -----------------|--------------|-------------------|--------------|-------------------------------|-------------------------
-Black Pear eSP   | | App | Publisher (DocumentReference)   | (Repository)                  |
+Black Pear eSP   | | App | Publisher (DocumentReference) Black Pear eSP  | (Repository)                  |
 Advanced Adastra | Devon Doctors | | | |
 EMIS Web         | GPs | | | |
 Northgate AIS    | Somerset CC | | | |
