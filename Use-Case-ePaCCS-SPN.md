@@ -6,25 +6,22 @@
 
 # SIDeR interoperability patterns & roles
  
-System           | Organisation | Contextual launch | Subscription | Record location and retrieval | Resolve local identifier 
------------------|--------------|-------------------|--------------|-------------------------------|-------------------------
-Black Pear eSP   | | App | Publisher (DocumentReference) Black Pear eSP  | (Repository)                  |
-Advanced Adastra | Devon Doctors | | | |
-EMIS Web         | GPs | | | |
-Northgate AIS    | Somerset CC | | | |
-Liquid Logic LCS | Somerset CC | | | |
-Servelec Rio     | SOMPar | | | |
-Servelec Oceano  | SOMPar | | | |
-Iaptus           | SOMPar | | | |
-Intersystems TIE | SOMPar, YDH, Musgrove| | Subscriber (rest-hook) | |
-NHSmail          | | | Subscriber (secure-email) | |
+Organisation     | Contextual launch | Subscription | Record location and retrieval | Resolve local identifier 
+-----------------|-------------------|--------------|-------------------------------|-------------------------
+BPS | App [eSP] | Publisher (DocumentReference) [eSP]  | Repository |
+DD | | |
+SCC | | | |
+SOMPar | Launcher [Rio, Oceanus, Iaptus] | Subscriber (rest-hook) [TIE] | |
+YDH | Launcher (TrakCare) | Subscriber (rest-hook) [TIE] | |
+MPH | Launcher (Maxims) | Subscriber (rest-hook) [TIE] | |
+SMH | | Subscriber (secure-email) [NHSmail] | |
+SWAS | | Subscriber (secure-email) [NHSmail] | |
 
 # Other interoperability
 
-Provider          | Consumer         | Description 
-------------------|------------------|------------
-EMIS Web          | Black Pear eSP   | Pyrusium runs App in context of current EMIS Web session
-Black Pear eSP    | Advanced Adastra | Plans are available in Adastra using SPN API 
-Black Pear eSP    | (Email)          | TBC. (Expected to be migrated to use Subscription pattern)
+Organisation | Provider          | Consumer         | Description 
+-------------|------------------|------------------|------------
+GPs | EMIS Web          | Black Pear eSP   | Pyrusium runs eSP App in context of current EMIS Web session
+Devon Doctors | Black Pear eSP    | Advanced Adastra | Plans are available in Adastra using SPN API 
  
  
