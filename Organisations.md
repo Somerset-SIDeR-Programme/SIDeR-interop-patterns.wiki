@@ -15,5 +15,5 @@ MPH | Musgrove Park Hospital | Intersystems TIE
 MPH | Musgrove Park Hospital | IMS Maxims
 MPH | Musgrove Park Hospital | ePro
 SMH | St Margaret's Hospice | Advanced CrossCare
-SMH | St Margaret's Hospice | 
+SMH | St Margaret's Hospice | Custom CrossCare Adapter
 SWAS | South West Ambulance Service | NHSmail
