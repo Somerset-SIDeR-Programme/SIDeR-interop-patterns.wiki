@@ -8,7 +8,7 @@ Organisation     | Contextual launch | Subscription | Record location and retrie
 BPS | App [eSP] | | Client [eSP], Repository [eSP] |
 DD | | |
 GP | | | Repository [pyrusConnect] |
-SCC | Launcher [Northgate, Liquid Logic] | | Repository [Northgate AIS] |
+SCC | Launcher [Northgate, Liquid Logic] | | Repository [Northgate, Liquid Logic] |
 SOMPar | Launcher [Rio, Oceanus, Iaptus] | | Repository [TIE] |
 YDH | Launcher [TrakCare] | | Repository [TIE] |
 MPH | Launcher [Maxims, ePro] | | Repository [TIE] |
