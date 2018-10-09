@@ -23,6 +23,7 @@ SWAS | | Subscriber (secure-email) [NHSmail] | |
 Organisation | Provider          | Consumer         | Description 
 -------------|------------------|------------------|------------
 GPs | EMIS Web          | Black Pear eSP   | Pyrusium runs eSP App in context of current EMIS Web session
+GPs | Black Pear eSP          | NHSmail   | eSP sends email notification of changed care plans
 Devon Doctors | Black Pear eSP    | Advanced Adastra | Plans are available in Adastra using SPN API 
  
  
