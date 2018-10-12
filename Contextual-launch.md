@@ -25,11 +25,17 @@ Name | Type | Description
 patient | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) for the patient  
 location | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) of the organisation or site of the practitioner launching the  app 
 practitioner | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) of the practitioner launching the app 
+exp | [date](https://www.hl7.org/fhir/search.html#date) | identifies the expiration time on or after which the url MUST NOT be launched
+nbf | [date](https://www.hl7.org/fhir/search.html#date) | identifies the time before which the url MUST NOT be launched
+
+
+
 
 Implementations must:
 - reject requests where `location` and `practitioner` parameters are missing or unrecognised
 - support `patient` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
 - support `location` parameter where system=`https://fhir.nhs.uk/Id/ods-organization-code`
+- reject requests outside the bounds of the exp and nbf parameters where these are provided. Processing follows the rules for [JWT exp/nbf claims](https://tools.ietf.org/html/rfc7519#section-4.1)
 
 Implementations may support:
 - `patient` parameter with other systems, subject to local agreement
