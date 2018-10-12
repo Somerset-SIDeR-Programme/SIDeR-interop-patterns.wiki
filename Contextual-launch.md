@@ -25,11 +25,8 @@ Name | Type | Description
 patient | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) for the patient  
 location | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) of the organisation or site of the practitioner launching the  app 
 practitioner | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) of the practitioner launching the app 
-exp | [date](https://www.hl7.org/fhir/search.html#date) | identifies the expiration time on or after which the url MUST NOT be launched
-nbf | [date](https://www.hl7.org/fhir/search.html#date) | identifies the time before which the url MUST NOT be launched
-
-
-
+exp | [date](https://www.hl7.org/fhir/search.html#date) | Identifies the expiration time on or after which the url MUST NOT be launched. Comparator prefixes (eq, ne, etc) must not be used.
+nbf | [date](https://www.hl7.org/fhir/search.html#date) | Identifies the time before which the url MUST NOT be launched. Comparator prefixes (eq, ne, etc) must not be used.
 
 Implementations must:
 - reject requests where `location` and `practitioner` parameters are missing or unrecognised
