@@ -7,7 +7,7 @@ Patient information is held within a number of information systems across the he
 For example, when a patient record is created within a care plan system (the Publisher), a DocumentReference in JSON format is PUT to the url: `https://sider.nhs.uk/msg/DocumentReference/123`. The receiving system (the Subscriber) acts on the information by adding a flag to a local patient record.
 
 # Questions
-- Given that users will occasionally trace patients to the wrong NHS number, is there an additional way to identify the patient other than by NHS number? (Q from UHCW in West Midlands). SIDeR uses 
+- Given that users will occasionally trace patients to the wrong NHS number, is there an additional way to identify the patient other than by NHS number? (Q from UHCW in West Midlands). SIDeR uses verified NHS number
 - Where DocumentReference is shared, can we define a standard set of metadata that will be made available? Can we differentiate updates/deletions? Does DocumentReference include an expiry date after which the document is no longer valid?
 
 # Implementation
