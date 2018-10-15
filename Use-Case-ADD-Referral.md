@@ -34,7 +34,7 @@ A53|Cancel patient returns from a Leave of Absence||X|
 
 # Questions
 - HLv2 or FHIR?
-- How is Death notified?
+- How is Death notified? A31 where patient is deceased. NB: This is not formal notification of death but is sufficient to provide an indication that patient is probably deceased.
 
 # SIDeR interoperability patterns & roles
  
