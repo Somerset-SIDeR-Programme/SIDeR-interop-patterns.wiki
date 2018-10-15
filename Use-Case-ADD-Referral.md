@@ -1,7 +1,7 @@
 # Context
 
 ## Capabilities
-Message|Value|YDH|TST|SomPAR
+Message|Value|YDH|MPH|SomPAR
 -------|-----|---|---|------
 A01|Admit/visit notification|X|X|X
 A02|Transfer a patient|X|X|X
