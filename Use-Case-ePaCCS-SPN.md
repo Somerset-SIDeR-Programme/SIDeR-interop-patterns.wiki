@@ -18,6 +18,10 @@ MPH | Launcher (Maxims, ePro) | Subscriber (rest-hook) [TIE] | |
 SMH | | Subscriber (secure-email) [NHSmail] | |
 SWAS | | Subscriber (secure-email) [NHSmail] | |
 
+## Sample resources
+[DocumentReference.001.json](https://raw.githubusercontent.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/master/Use%20case-ePaCCS%20%26%20SPN.DocumentReference.001.json) Black Pear ePaCCS record
+
+
 # Other interoperability
 
 Organisation | Provider          | Consumer         | Description 
