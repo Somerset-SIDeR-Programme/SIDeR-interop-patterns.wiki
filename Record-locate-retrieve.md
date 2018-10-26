@@ -7,14 +7,12 @@ Patient information necessary for care may be held on multiple systems e.g. PAS,
 An application can be configured to query another system so that a user knows whether the system holds relevant information about a specific patient.
 
 # Questions
--
+- Where information could be held in multiple sources, can we minimise conflicts by agreeing which organisations will share particular data items?
 
 # Implementation
-A document-centric paradigm will be adopted to provide flexibility and extensibility for implementers.
+A standardised approach with a degree of optionality will be adopted to provide flexibility and extensibility for implementers. This flexibility means that additional information is required by the consumer to ensure that information is interpreted in a safe and reliable manner. The server capability statement will be used to describe the behaviour of the system.
 
-This flexibility means that additional information is required by the consumer to ensure that information is interpreted in a safe and reliable manner. The server capability statement will be used to describe the behaviour of the system.
-
-Specification is aligned to the CareConnectAPI specification. Only a subset of the CareConnectAPI specification need be implemented to support the SIDeR use cases. 
+The specification is aligned to the CareConnectAPI specification. Only a subset of the CareConnectAPI specification need be implemented to support the SIDeR use cases. 
 
 ## CapabilityStatement
 Endpoints must support the FHIR REST API [`capabilities`](https://www.hl7.org/fhir/http.html#capabilities) interaction.
@@ -58,7 +56,7 @@ Endpoints should implement a [Care Connect API MedicationStatement search](https
 ### Search parameters
 Implementations must:
 - support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
-- TODO: date?
+- support `status` parameter. For initial use cases only `active` medication is required.
 
 ## AllergyIntolerance search
 Endpoints should implement a [Care Connect API AllergyIntolerance search](https://nhsconnect.github.io/CareConnectAPI/api_clinical_allergyintolerance.html#2-search) search so that Active Medications data can be shared.
@@ -89,3 +87,4 @@ Implementations must:
 
 Implementations must:
 - document the document and data types expected to be returned. (i.e. within their capability statement)
+- initially provide Active Care Plans
