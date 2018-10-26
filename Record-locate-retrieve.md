@@ -14,24 +14,26 @@ A document-centric paradigm will be adopted to provide flexibility and extensibi
 
 This flexibility means that additional information is required by the consumer to ensure that information is interpreted in a safe and reliable manner. The server capability statement will be used to describe the behaviour of the system.
 
+Specification is aligned to the CareConnectAPI specification. Only a subset of the CareConnectAPI specification need be implemented to support the SIDeR use cases. 
+
 ## CapabilityStatement
 Endpoints must support the FHIR REST API [`capabilities`](https://www.hl7.org/fhir/http.html#capabilities) interaction.
 
-## DocumentReference search
-Endpoints must implement a FHIR DocumentReference search.
-
-In the initial phases, organisations may propose the data and formats they wish to share based on domain knowledge and complexity of implementation. It is expected that the content provided by each organisation will evolve over time in parallel with user requirements and that there will be harmonisation of structured coded content by adoption of FHIR profiles.
+## Patient search
+Endpoints must implement a [Care Connect API Patient search](https://nhsconnect.github.io/CareConnectAPI/api_entity_patient.html#2-search-parameters).
 
 ### Search parameters
-Name | Type | Description 
------|------|------------
-patient.identifier | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) for the patient  
-status | [token](https://www.hl7.org/fhir/search.html#token) | current | superseded | entered-in-error
-
 Implementations must:
-- support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
-- support `status` parameter with value `current`
-- document the data types expected to be returned. (i.e. within their capability statement)
+- support `identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
+
+### Response
+Clients may assume that if no matching patient is returned from an endpoint, no additional resources (e.g. Encounters) will be available.
+
+Patient resource will be decorated with:
+* Responsible clinicians and social care professionals & contact details
+* Home support details including carer contact details
+* Next of kin contact details
+* Communication needs (e.g. hearing loss/ preferred language) 
 
 ### Restricted patients
 Organisations may choose to restrict sharing of information to respect client wishes and/or legal status and/or court order. In this case the organisation may:
@@ -42,3 +44,48 @@ Organisations may choose to restrict sharing of information to respect client wi
 
 Implementations must:
 - document their behaviour with respect to restricted patients (i.e. within their capability statement)
+
+## Encounter search
+Endpoints should implement a [Care Connect API Encounter search](https://nhsconnect.github.io/CareConnectAPI/api_entity_patient.html#2-search-parameters) search so that Clinical Encounters data can be shared.
+
+### Search parameters
+Implementations must:
+- support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
+
+## MedicationStatement search
+Endpoints should implement a [Care Connect API MedicationStatement search](https://nhsconnect.github.io/CareConnectAPI/api_medication_medicationstatement.html#2-search) search so that Active Medications data can be shared.
+
+### Search parameters
+Implementations must:
+- support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
+- TODO: date?
+
+## AllergyIntolerance search
+Endpoints should implement a [Care Connect API AllergyIntolerance search](https://nhsconnect.github.io/CareConnectAPI/api_clinical_allergyintolerance.html#2-search) search so that Active Medications data can be shared.
+
+### Search parameters
+Implementations must:
+- support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
+
+## Condition search
+Endpoints should implement a [Care Connect API Condition search](https://nhsconnect.github.io/CareConnectAPI/api_clinical_condition.html#2-search) search so that Active conditions and diagnoses can be shared.
+
+### Search parameters
+Implementations must:
+- support `asserted-date` parameter.
+- support `clinical-status` parameter. It is acceptable if results are only returned for `active` and `relapse`.
+- support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`.
+
+## DocumentReference search
+Endpoints must implement a [CareConnect API DocumentReference search](https://nhsconnect.github.io/CareConnectAPI/api_documents_documentreference.html#2-search).
+
+In the initial phases, organisations may propose the data and formats they wish to share based on domain knowledge and complexity of implementation. It is expected that the content provided by each organisation will evolve over time in parallel with user requirements and that there will be harmonisation of structured coded content by adoption of FHIR profiles.
+
+### Search parameters
+Implementations must:
+- support `date` parameter.
+- support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`.
+- support `status` parameter with value `current`
+
+Implementations must:
+- document the document and data types expected to be returned. (i.e. within their capability statement)
