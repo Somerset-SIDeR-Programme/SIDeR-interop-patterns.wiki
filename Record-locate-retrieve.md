@@ -8,6 +8,7 @@ An application can be configured to query another system so that a user knows wh
 
 # Questions
 - Where information could be held in multiple sources, can we minimise conflicts by agreeing which organisations will share particular data items?
+- Can we use Condition.category to refine data returned (e.g. to identify problems?)
 
 # Implementation
 A standardised approach with a degree of optionality will be adopted to provide flexibility and extensibility for implementers. This flexibility means that additional information is required by the consumer to ensure that information is interpreted in a safe and reliable manner. The server capability statement will be used to describe the behaviour of the system.
@@ -59,7 +60,7 @@ Implementations must:
 - support `status` parameter. For initial use cases only `active` medication is required.
 
 ## AllergyIntolerance search
-Endpoints should implement a [Care Connect API AllergyIntolerance search](https://nhsconnect.github.io/CareConnectAPI/api_clinical_allergyintolerance.html#2-search) search so that Active Medications data can be shared.
+Endpoints should implement a [Care Connect API AllergyIntolerance search](https://nhsconnect.github.io/CareConnectAPI/api_clinical_allergyintolerance.html#2-search) search so that Active allergy data can be shared.
 
 ### Search parameters
 Implementations must:
