@@ -49,6 +49,7 @@ Endpoints should implement a [Care Connect API Encounter search](https://nhsconn
 
 ### Search parameters
 Implementations must:
+- support `date` parameter
 - support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
 
 ## MedicationStatement search
