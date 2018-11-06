@@ -15,7 +15,7 @@ SCC | Launcher [Northgate, Liquid Logic] | Subscriber (rest-hook) [?] | |
 SOMPar | Launcher [Rio, Oceanus, Iaptus] | Subscriber (rest-hook) [TIE] | |
 YDH | Launcher (TrakCare) | Subscriber (rest-hook) [TIE] | |
 MPH | Launcher (Maxims, ePro) | Subscriber (rest-hook) [TIE] | |
-SMH | | Subscriber (secure-email) [NHSmail] | |
+SMH | | Subscriber (rest-hook) [CrossCare] | |
 SWAS | | Subscriber (secure-email) [NHSmail] | |
 
 ## Sample resources
