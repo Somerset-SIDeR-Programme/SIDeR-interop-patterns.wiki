@@ -12,7 +12,7 @@ SCC | Launcher [Northgate, Liquid Logic] | | Repository [Northgate, Liquid Logic
 SOMPar | Launcher [Rio, Oceanus, Iaptus] | | Repository [TIE] |
 YDH | Launcher [TrakCare] | | Repository [TIE] |
 MPH | Launcher [Maxims, ePro] | | Repository [TIE] |
-SMH | Launcher [CrossCare] | | |
+SMH | Launcher [CrossCare] | | Repository [CrossCare] |
 SWAS | | | |
 
 # Other interoperability
