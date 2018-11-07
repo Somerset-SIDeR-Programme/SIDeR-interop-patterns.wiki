@@ -8,7 +8,7 @@
  
 Organisation     | Contextual launch | Subscription | Record location and retrieval | Resolve local identifier 
 -----------------|-------------------|--------------|-------------------------------|-------------------------
-BPS | App [eSP] | Publisher (DocumentReference) [eSP]  | Repository |
+BPS | App [eSP] | Publisher (DocumentReference) [eSP]  |  |
 DD | | |
 GP | | |
 SCC | Launcher [Northgate, Liquid Logic] | Subscriber (rest-hook) [?] | |
