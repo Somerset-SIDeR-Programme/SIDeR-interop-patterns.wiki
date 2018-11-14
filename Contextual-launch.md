@@ -8,9 +8,9 @@ An application can be configured to launch another system within the context of 
 
 For example, a browser launched to the url:
 
-   `https://sider.nhs.uk/app/launch?patient=https://fhir.nhs.uk/Id/nhs-number|4123456789&location=https://fhir.nhs.uk/Id/ods-organization-code|A12345&practitioner=https://sider.nhs.uk/auth|doctor@nhs.net`
+   `https://sider.nhs.uk/app/launch?patient=https://fhir.nhs.uk/Id/nhs-number|4123456789&birthdate=2001-12-25&location=https://fhir.nhs.uk/Id/ods-organization-code|A12345&practitioner=https://sider.nhs.uk/auth|doctor@nhs.net`
 
-would open on a screen displaying information for the patient with NHS number `4123456789`, appropriate for `A12345` and `doctor@nhs.net`.
+would open on a screen displaying information for the patient with NHS number `4123456789`, born on 25th Dec 2001 appropriate for `A12345` and `doctor@nhs.net`.
 
 # Questions
 - 
@@ -23,12 +23,14 @@ App is the web application launched in context.
 Name | Type | Description 
 -----|------|------------
 patient | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) for the patient  
+birthdate | [date](https://www.hl7.org/fhir/search.html#date) | The birthdate of the patient. Must be a date. 
 location | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) of the organisation or site of the practitioner launching the  app 
 practitioner | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) of the practitioner launching the app 
-exp | [date](https://www.hl7.org/fhir/search.html#date) | Identifies the expiration time on or after which the url MUST NOT be launched. Comparator prefixes (eq, ne, etc) must not be used.
-nbf | [date](https://www.hl7.org/fhir/search.html#date) | Identifies the time before which the url MUST NOT be launched. Comparator prefixes (eq, ne, etc) must not be used.
+exp | [date](https://www.hl7.org/fhir/search.html#date) | Identifies the expiration time on or after which the url MUST NOT be launched. Comparator prefixes (eq, ne, etc) must not be used. Must be a dateTime.
+nbf | [date](https://www.hl7.org/fhir/search.html#date) | Identifies the time before which the url MUST NOT be launched. Comparator prefixes (eq, ne, etc) must not be used. Must be a dateTime.
 
 Implementations must:
+- reject requests where `patient` and `birthdate` parameters are missing or unrecognised
 - reject requests where `location` and `practitioner` parameters are missing or unrecognised
 - support `patient` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
 - support `location` parameter where system=`https://fhir.nhs.uk/Id/ods-organization-code`
