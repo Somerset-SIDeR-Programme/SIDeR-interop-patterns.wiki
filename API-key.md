@@ -15,7 +15,6 @@ API key can be transmitted in more than one way, according to the capabilities o
 ## HTTP header
 ````
 x-api-key=987654312
-https://sider.nhs.uk/app/Patient?identifier=https://fhir.nhs.uk/Id/nhs-number|4123456789
 ````
 ## URL 
 ````
