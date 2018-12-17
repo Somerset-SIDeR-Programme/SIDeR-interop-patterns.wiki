@@ -21,6 +21,8 @@ Endpoints must support the FHIR REST API [`capabilities`](https://www.hl7.org/fh
 ## Patient search
 Endpoints must implement a [Care Connect API Patient search](https://nhsconnect.github.io/CareConnectAPI/api_entity_patient.html#2-search-parameters).
 
+[Example endpoint](https://data.developer.nhs.uk/ccri-fhir/STU3/Patient?identifier=9658218873)
+
 ### Search parameters
 Implementations must:
 - support `identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
@@ -46,6 +48,8 @@ Implementations must:
 
 ## Encounter search
 Endpoints should implement a [Care Connect API Encounter search](https://nhsconnect.github.io/CareConnectAPI/api_entity_patient.html#2-search-parameters) search so that Clinical Encounters data can be shared.
+
+[Example endpoint](https://data.developer.nhs.uk/ccri-fhir/STU3/Encounter?patient=1183)
 
 ### Search parameters
 Implementations must:
