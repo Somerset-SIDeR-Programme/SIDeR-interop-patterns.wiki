@@ -11,7 +11,7 @@ As the query string is visible within a browser a malicious actor could change t
    `https://sider.nhs.uk/fhir/Patient?enc=akeyid|LKJHADF8HGL2398ADFJDFKDF456`
 
 # Questions
-- AES256 meets standards but generates relatively long URLs. Will this create a problem?
+None
 
 # Implementation
 ## Requestor
