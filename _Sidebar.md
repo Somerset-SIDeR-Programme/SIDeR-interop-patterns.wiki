@@ -8,7 +8,7 @@
 
 # Architectural patterns
 * [Federated MPI](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/federated-mpi)
-* [Record location and retrieval demonstrator](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/scc-demonstrator)
+* [Record location and retrieval demonstrator](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/sscr-demonstrator)
 
 # Security patterns
 * [Query string obfuscation](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/query-string-obfuscation)
