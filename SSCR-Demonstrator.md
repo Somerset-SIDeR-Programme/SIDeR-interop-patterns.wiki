@@ -9,7 +9,7 @@ As this is relatively complex it is important to seek early feedback from end us
 The SSCR Demonstrator app will allow this feedback to be solicited before SIDeR endpoints are completed.
 
 # Questions
-None
+Are SIDeR organisations happy to publish demo data as part of the project?
 
 # Implementation
 ## Patient demographics
