@@ -38,10 +38,12 @@ path | content | mocks request
 
 ### Scenarios
 The files will need to support the following scenarios:
-(To be elaborated in conjunction with clinicians)
 
 #### Scenario 1 – registered patient – average patient in area
-Age 67 - male
+* MCANUFF, Hubert (Mr), born: 31-Mar-1956 (62y), gender: M, NHS: 9449307393  
+* address: Elvedon Court, Epsom Road, Leatherhead, Surrey, KT22 8TD 	
+* GP practice: H81109
+
 ##### Current problems
 * COPD
 * Past Medical History
@@ -50,7 +52,7 @@ Age 67 - male
 
 ##### Medication
 * Salbutamol inhaler 	2puffs as required – max 8 puffs in 24hours
-* Braltus inhaler		1 puff od
+* Braltus inhaler	1 puff od
 
 ##### Allergies
 None recorded
@@ -69,7 +71,10 @@ None recorded
 * O2 sats 95%
 
 #### Scenario 2 – temporary resident
-Age 89 female
+* TARANG, Rajshri (Mrs), born: 30-May-1930 (88y), gender: F, NHS: 9449307210
+* address: 2 Simons Court, Randalls Road, Leatherhead, Surrey, KT22 7TE
+* GP practice: H81109
+
 ##### Current problems
 * Dementia
 * Frailty
@@ -100,8 +105,9 @@ Age 89 female
 None of this would be available of course!
 
 #### Scenario 3 – restricted access
-
-Age 45 – male
+* DEMAYO, Cinco (Mr), born: 05-May-1974 (44y), gender: M, NHS: 9449310106
+* address: 17 Banstead Road, Epsom, Surrey, KT17 3EZ
+* GP practice: H81109
 
 ##### Current problems
 * Depression
@@ -125,8 +131,9 @@ None recorded
 Last encounters locked by GP
 
 #### Scenario 4 patient under 16
-
-Age 13 - male
+* LIEBERMAN, Meir (Mr), born: 19-Dec-2005 (13y), gender: M, NHS: 9449307873
+* address: 1 Spinney Close, Worcester Park, Surrey, KT4 7BS
+* GP practice: H81109
 
 ##### Current problems
 * Cystic Fibrosis
@@ -140,15 +147,15 @@ Age 13 - male
 * Ciprofloxacin 500mg 	1 four times daily if developing chest infection
 * Salbutamol inhaler 	2puffs qds  as required – max 8 puffs in 24hours
 
-
 ##### Allergies
 None recorded
 
 ##### Encounters
 
 #### Scenario 5 – multiple LTC
-
-Female Age 83
+* RHYS, Margaret (Ms), born: 13-Oct-1936 (82y), gender: F, NHS: 9449303789
+* address: 25 Imber Close, Esher, Surrey, KT10 8ED
+* GP practice: H81109
 
 ##### Current Problems
 * Diabetes
