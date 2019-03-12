@@ -39,10 +39,152 @@ path | content | mocks request
 ### Scenarios
 The files will need to support the following scenarios:
 (To be elaborated in conjunction with clinicians)
-- Patient from within area
-- New patient from out of area
-- Patient with restricted access
-- Patient under 16
-- Complex patient with multiple comorbidities under care of multiple organisations
+
+#### Scenario 1 – registered patient – average patient in area
+Age 67 - male
+##### Current problems
+* COPD
+* Past Medical History
+* Appendicectomy  1961
+* Fractured radius and ulna 1966
+
+##### Medication
+* Salbutamol inhaler 	2puffs as required – max 8 puffs in 24hours
+* Braltus inhaler		1 puff od
+
+##### Allergies
+None recorded
+
+##### Encounters
+* 27/2/2019
+* 22/02/2019
+* 4/8/18
+
+* Height 173cm
+* Weight 87kg
+* BMI= 29.0
+* BP= 142/76
+* PEFR=360
+* FEV/FVC ratio = 61%
+* O2 sats 95%
+
+#### Scenario 2 – temporary resident
+Age 89 female
+##### Current problems
+* Dementia
+* Frailty
+* LVF
+* Falls
+
+##### Past Medical History
+* MI 2001
+* TIA 2008
+* #NOF 2009
+* Thompson’s arthroplasty  2009
+
+##### Medication
+* Aspirin 75mg once daily
+* Simvastatin 40mg nocte
+* Ramipril 5mg once daily
+* Bisoprolol 2.5mg once daily
+* Donepezil 5mg od
+
+##### Allergies
+* Suplphonamides
+
+##### Encounters
+* 14/01/2019
+* 6/06/2018
+* 04/03/2018
+
+None of this would be available of course!
+
+#### Scenario 3 – restricted access
+
+Age 45 – male
+
+##### Current problems
+* Depression
+* Fibromyalgia
+* Irritable Bowel Syndrome
+
+##### Past Medical History
+* Sexual abuse 1981
+* Attempted suicide 2008
+* [X]Overdose paracetamol  2012
+
+##### Medication
+* Citalopram 40mg one daily
+* Mirtazapine 45mg one at night
+
+
+##### Allergies
+None recorded
+
+##### Encounters
+Last encounters locked by GP
+
+#### Scenario 4 patient under 16
+
+Age 13 - male
+
+##### Current problems
+* Cystic Fibrosis
+* Past Medical History
+* Emergency admission 2009
+* Chest Infection NoS 2012
+* Sweat test
+
+##### Medication
+* Creon  25000 		2 capsules with breakfast and snacks, 4 with main meals
+* Ciprofloxacin 500mg 	1 four times daily if developing chest infection
+* Salbutamol inhaler 	2puffs qds  as required – max 8 puffs in 24hours
+
+
+##### Allergies
+None recorded
+
+##### Encounters
+
+#### Scenario 5 – multiple LTC
+
+Female Age 83
+
+##### Current Problems
+* Diabetes
+* Cardiovascular disease
+* Chronic Kidney Disease Stage 2
+* Heart Failure
+* Frailty
+* Peripheral vascular disease
+* Hiatus Hernia
+* Decubitus ulcer
+* [V] Has colostomy
+* Hypothyroidism
+* Mild Memory Disturbance
+
+##### PMH
+* MI 2004
+* Below Knee Amputation – 2010
+* Single Live Birth 1956
+* Post natal depression 1957
+* Pneumonia  1968
+* Carcinoma colon 1993
+
+##### Medication
+* Furosemide 20mg 	one in the morning
+* Lisinopril 10mg		one in the morning
+* Aspirin 75mg		one in the morning
+* Omeprazole 20mg 	one daily
+* Atorvastatin 20mg 	one daily
+* Bisoprolol 10mg 	one daily
+* Metformin 500mg	one twice daily
+* Thyroxine 100mcg	one daily 	
+* Coloplast Assura maxi	use as directed
+* Sitagliptin 50mg 	50mg once daily
+
+##### Allergies
+None recorded
+
 
 
