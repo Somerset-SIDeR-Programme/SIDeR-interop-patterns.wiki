@@ -15,6 +15,12 @@ A standardised approach with a degree of optionality will be adopted to provide 
 
 The specification is aligned to the CareConnectAPI specification. Only a subset of the CareConnectAPI specification need be implemented to support the SIDeR use cases. 
 
+## Overview
+A client application (e.g. SIDeR Shared Care Record) will orchestrate interaction with various services as shown in the following sequence diagram:
+![UML Use case diagram for ePaCCS & SPN](https://raw.githubusercontent.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/master/SIDeR%20eSP%20for%20Shared%20Care%20Record.record-locate-retrieve.sequence.png)
+
+
+
 ## CapabilityStatement
 Endpoints must support the FHIR REST API [`capabilities`](https://www.hl7.org/fhir/http.html#capabilities) interaction.
 
