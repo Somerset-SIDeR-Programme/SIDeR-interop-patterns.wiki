@@ -96,7 +96,7 @@ Implementations must:
 ## AllergyIntolerance search
 Endpoints should implement a [Care Connect API AllergyIntolerance search](https://nhsconnect.github.io/CareConnectAPI/api_clinical_allergyintolerance.html#2-search) search so that Active allergy data can be shared.
 
-Where `no known allergy` is recorded for a patient, this can be reported using a SNOMED CT:
+Where `no known allergy` is recorded for a patient, this can be returned using:
 ````
 "code": {
     "coding": [
