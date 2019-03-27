@@ -8,7 +8,30 @@ An application can be configured to query another system so that a user knows wh
 
 # Questions
 - Where information could be held in multiple sources, can we minimise conflicts by agreeing which organisations will share particular data items?
+
 - Can we use Condition.category to refine data returned (e.g. to identify problems?)
+
+- What convention do we use where no codes available? `CodeableConcept` with `text` and no `coding`?
+````
+"x": {
+        "text": "This is all we know!"
+}
+````
+
+- Do we want to use a security tag for restricted or sensitive patients? For example:
+````
+"meta": {
+	"security": [
+		{
+			"system": "http://hl7.org/fhir/v3/Confidentiality",
+			"code": "restricted"
+		}
+	]
+}
+````
+(see https://www.hl7.org/fhir/STU3/valueset-security-labels.html)
+
+How many organisations would share info for restricted patients? If all are denying patient then not relevant!
 
 # Implementation
 A standardised approach with a degree of optionality will be adopted to provide flexibility and extensibility for implementers. This flexibility means that additional information is required by the consumer to ensure that information is interpreted in a safe and reliable manner. The server capability statement will be used to describe the behaviour of the system.
@@ -73,6 +96,19 @@ Implementations must:
 ## AllergyIntolerance search
 Endpoints should implement a [Care Connect API AllergyIntolerance search](https://nhsconnect.github.io/CareConnectAPI/api_clinical_allergyintolerance.html#2-search) search so that Active allergy data can be shared.
 
+Where `no known allergy` is recorded for a patient, this can be reported using a SNOMED CT:
+````
+"code": {
+    "coding": [
+        {
+            "code": "716186003",
+            "display": "No known allergy",
+            "system": "http://snomed.info/sct"
+        }
+    ]
+}
+````
+
 ### Search parameters
 Implementations must:
 - support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
@@ -93,7 +129,7 @@ In the initial phases, organisations may propose the data and formats they wish 
 
 ### Search parameters
 Implementations must:
-- support `date` parameter.
+- support `created` parameter.
 - support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`.
 - support `status` parameter with value `current`
 
