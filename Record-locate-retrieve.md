@@ -119,7 +119,7 @@ Endpoints should implement a [Care Connect API Condition search](https://nhsconn
 ### Search parameters
 Implementations must:
 - support `asserted-date` parameter.
-- support `clinical-status` parameter. It is acceptable if results are only returned for `active` and `relapse`.
+- support `clinical-status` parameter. It is acceptable if results are only returned for `active`.
 - support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`.
 
 ## DocumentReference search
