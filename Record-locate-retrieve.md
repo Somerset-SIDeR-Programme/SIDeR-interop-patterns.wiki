@@ -96,6 +96,43 @@ Implementations must:
 - support `date` parameter
 - support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
 
+### Response
+#### period
+Encounter can be used to represent episodes of care as well as individual encounters.
+
+Where only one date can be reliably determined, use this for both `period.start` and `period.end`:
+````
+"period": {
+  "start": "2018-01-04",
+  "end": "2018-01-04"
+}
+````
+
+For a longer episode of care (lasting more than 1 day), response should include both `period.start` and `period.end`. For example, an inpatient stay:
+````
+"period": {
+  "start": "2018-01-04",
+  "end": "2018-01-18"
+}
+````
+
+An ongoing episode of care can be shown using the `status`. In this case `period.end` may be populated if known.
+````
+"status": "ongoing",
+"period": {
+  "start": "2018-01-04"
+}
+````
+
+Similarly, a planned episode of care can be shown using the `status`: 
+````
+"status": "planned",
+"period": {
+  "start": "2020-12-20"
+  "end": "2020-12-28"
+}
+````
+
 ## MedicationStatement search
 Endpoints should implement a [Care Connect API MedicationStatement search](https://nhsconnect.github.io/CareConnectAPI/api_medication_medicationstatement.html#2-search) search so that Active Medications data can be shared.
 
