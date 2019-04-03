@@ -107,6 +107,11 @@ Implementations must:
 ## AllergyIntolerance search
 Endpoints should implement a [Care Connect API AllergyIntolerance search](https://nhsconnect.github.io/CareConnectAPI/api_clinical_allergyintolerance.html#2-search) search so that Active allergy data can be shared.
 
+### Search parameters
+Implementations must:
+- support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
+
+### Response
 Where `no known allergy` is recorded for a patient, this can be returned using:
 ````
 "code": {
@@ -119,10 +124,6 @@ Where `no known allergy` is recorded for a patient, this can be returned using:
     ]
 }
 ````
-
-### Search parameters
-Implementations must:
-- support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
 
 ## Condition search
 Endpoints should implement a [Care Connect API Condition search](https://nhsconnect.github.io/CareConnectAPI/api_clinical_condition.html#2-search) search so that Active conditions and diagnoses can be shared.
