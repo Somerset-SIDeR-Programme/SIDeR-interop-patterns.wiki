@@ -9,15 +9,6 @@ An application can be configured to query another system so that a user knows wh
 # Questions
 - Where information could be held in multiple sources, can we minimise conflicts by agreeing which organisations will share particular data items?
 
-- Can we use Condition.category to refine data returned (e.g. to identify problems?)
-
-- What convention do we use where no codes available? `CodeableConcept` with `text` and no `coding`?
-````
-"x": {
-        "text": "This is all we know!"
-}
-````
-
 - Do we want to use a security tag for restricted or sensitive patients? For example:
 ````
 "meta": {
@@ -42,8 +33,28 @@ The specification is aligned to the CareConnectAPI specification. Only a subset 
 A client application (e.g. SIDeR Shared Care Record) will orchestrate interaction with various services as shown in the following sequence diagram:
 ![UML Use case diagram for ePaCCS & SPN](https://raw.githubusercontent.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/master/SIDeR%20eSP%20for%20Shared%20Care%20Record.record-locate-retrieve.sequence.png)
 
+## Conventions
+The following conventions apply throughout.
 
-
+### CodeableConcept
+Where a resource contains a `CodeableConcept`, a `Coding` should be provided including a SNOMED-CT code and rubric:
+````
+"code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "{{SCT_CODE}}",
+        "display": "{{SCT_RUBRIC}}"
+      }
+    ]
+  }
+````
+Where an organisation is not able to provide a reliable `Coding`, the `text` may be provided:
+````
+"code": {
+    "text": "This is as much as we know!"
+  }
+````
 ## CapabilityStatement
 Endpoints must support the FHIR REST API [`capabilities`](https://www.hl7.org/fhir/http.html#capabilities) interaction.
 
