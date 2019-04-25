@@ -133,6 +133,15 @@ Similarly, a planned episode of care can be shown using the `status`:
 }
 ````
 
+### YDH Encounter mappings
+These are the SNOMED codes used for encounters in YDH at present, but may change.
+
+|SNOMED concept name|concept code|
+|-----------|----|
+|Outpatient environment|440655000|
+|Inpatient environment|394778007|
+|Accident and Emergency department|225728007|
+
 ## MedicationStatement search
 Endpoints should implement a [Care Connect API MedicationStatement search](https://nhsconnect.github.io/CareConnectAPI/api_medication_medicationstatement.html#2-search) search so that Active Medications data can be shared.
 
