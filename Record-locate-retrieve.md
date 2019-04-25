@@ -118,7 +118,7 @@ For a longer episode of care (lasting more than 1 day), response should include 
 
 An ongoing episode of care can be shown using the `status`. In this case `period.end` may be populated if known.
 ````
-"status": "ongoing",
+"status": "in-progress",
 "period": {
   "start": "2018-01-04"
 }
