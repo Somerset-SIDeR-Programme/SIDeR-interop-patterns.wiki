@@ -87,7 +87,7 @@ Implementations must:
 - document their behaviour with respect to restricted patients (i.e. within their capability statement)
 
 ## Encounter search
-Endpoints should implement a [Care Connect API Encounter search](https://nhsconnect.github.io/CareConnectAPI/api_entity_encounter.html#2-search-parameters) search so that Clinical Encounters data can be shared.
+Endpoints should implement a [Care Connect API Encounter search](https://nhsconnect.github.io/CareConnectAPI/api_workflow_encounter.html#21-search-parameters) search so that Clinical Encounters data can be shared.
 
 [Example data from Care Connect reference implementation](https://data.developer.nhs.uk/ccri-fhir/STU3/Encounter?patient=1183&_format=application/fhir+json)
 
