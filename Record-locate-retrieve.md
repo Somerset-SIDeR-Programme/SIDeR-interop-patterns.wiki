@@ -9,6 +9,8 @@ An application can be configured to query another system so that a user knows wh
 # Questions
 - Where information could be held in multiple sources, can we minimise conflicts by agreeing which organisations will share particular data items?
 
+- `MedicationStatement.effective` search could be complex to implement (e.g. does an EPS provide sufficient information to reliably assert that a Patient was using the medication on a particular date?). For our purposes would it be better to limit this to the date when the medication was first used/prescribed? 
+
 - Do we want to use a security tag for restricted or sensitive patients? For example:
 ````
 "meta": {
@@ -152,6 +154,7 @@ Endpoints should implement a [Care Connect API MedicationStatement search](https
 Implementations must:
 - support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
 - support `status` parameter. For initial use cases only `active` medication is required.
+- support `effective` parameter.
 
 ## AllergyIntolerance search
 Endpoints should implement a [Care Connect API AllergyIntolerance search](https://nhsconnect.github.io/CareConnectAPI/api_clinical_allergyintolerance.html#2-search) search so that Active allergy data can be shared.
