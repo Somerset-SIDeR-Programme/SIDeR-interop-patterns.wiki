@@ -11,6 +11,8 @@ An application can be configured to query another system so that a user knows wh
 
 - `MedicationStatement.effective` search could be complex to implement (e.g. does an EPS provide sufficient information to reliably assert that a Patient was using the medication on a particular date?). For our purposes would it be better to limit this to the date when the medication was first used/prescribed? 
 
+- `Flag` resource is a _warning or notification of some sort presented to the user_. There is an overlap with Condition and AllergyIntolerance so that some data could plausibly appear in both. The data models are virtually identical at the moment. Does the extra complexity of adding `Flag` provide sufficient benefit that it is justified>
+
 - Do we want to use a security tag for restricted or sensitive patients? For example:
 ````
 "meta": {
@@ -188,7 +190,7 @@ Implementations must:
 - support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`.
 
 ## DocumentReference search
-Endpoints must implement a [CareConnect API DocumentReference search](https://nhsconnect.github.io/CareConnectAPI/api_documents_documentreference.html#2-search).
+Endpoints should implement a [CareConnect API DocumentReference search](https://nhsconnect.github.io/CareConnectAPI/api_documents_documentreference.html#2-search).
 
 In the initial phases, organisations may propose the data and formats they wish to share based on domain knowledge and complexity of implementation. It is expected that the content provided by each organisation will evolve over time in parallel with user requirements and that there will be harmonisation of structured coded content by adoption of FHIR profiles.
 
@@ -201,3 +203,14 @@ Implementations must:
 Implementations must:
 - document the document and data types expected to be returned. (i.e. within their capability statement)
 - initially provide Active Care Plans
+
+## Flag search (under consideration!)
+Endpoints should implement a [FHIR Flag search](https://www.hl7.org/fhir/STU3/flag.html).
+
+It is likely that some Flag resources will also be represented in other resources e.g. AllergyIntolerance, Condition
+
+### Search parameters
+Implementations must:
+- support `date` parameter.
+- support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`.
+- support `status` parameter with value `active`
