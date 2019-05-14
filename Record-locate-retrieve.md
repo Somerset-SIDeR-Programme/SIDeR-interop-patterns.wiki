@@ -162,6 +162,7 @@ Endpoints should implement a [Care Connect API AllergyIntolerance search](https:
 ### Search parameters
 Implementations must:
 - support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
+- support `date` parameter
 
 ### Response
 Where `no known allergy` is recorded for a patient, this can be returned using:
