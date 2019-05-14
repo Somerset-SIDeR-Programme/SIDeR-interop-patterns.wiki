@@ -13,6 +13,8 @@ An application can be configured to query another system so that a user knows wh
 
 - `Flag` resource is a _warning or notification of some sort presented to the user_. There is an overlap with Condition and AllergyIntolerance so that some data could plausibly appear in both. The data models are virtually identical at the moment. Does the extra complexity of adding `Flag` provide sufficient benefit that it is justified>
 
+- Do we need to standardise use of `Encounter.class`, `Encounter.type`? How do we represent Specialty?
+
 - Do we want to use a security tag for restricted or sensitive patients? For example:
 ````
 "meta": {
