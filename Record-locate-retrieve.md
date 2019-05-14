@@ -89,10 +89,10 @@ Consumers must:
 Clients may assume that if no matching patient is returned from an endpoint, no additional resources (e.g. Encounters) will be available.
 
 Patient resource will be decorated with:
-* Responsible clinicians and social care professionals & contact details
-* Home support details including carer contact details
-* Next of kin contact details
-* Communication needs (e.g. hearing loss/ preferred language) 
+* Responsible clinicians and social care professionals & contact details (`Patient.contact`)
+* Home support details including carer contact details (`Patient.contact`)
+* Next of kin contact details (`Patient.contact`)
+* Communication needs (e.g. hearing loss/ preferred language) - using extension for NHS [Communication](https://fhir.hl7.org.uk/STU3/StructureDefinition/Extension-CareConnect-NHSCommunication-1)
 
 ### Restricted patients
 Organisations may choose to restrict sharing of information to respect client wishes and/or legal status and/or court order. In this case the organisation may:
