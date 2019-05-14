@@ -9,6 +9,8 @@ An application can be configured to query another system so that a user knows wh
 # Questions
 - Where information could be held in multiple sources, can we minimise conflicts by agreeing which organisations will share particular data items?
 
+- Is `Patient.contact` sufficient to represent the contact details of third parties involved with a patient and differentiated by type (e.g. next-of-kin, carer, clinician)? This also allows an organisation to be referenced if necessary (e.g. out of hours contact team).
+
 - `MedicationStatement.effective` search could be complex to implement (e.g. does an EPS provide sufficient information to reliably assert that a Patient was using the medication on a particular date?). For our purposes would it be better to limit this to the date when the medication was first used/prescribed? 
 
 - `Flag` resource is a _warning or notification of some sort presented to the user_. There is an overlap with Condition and AllergyIntolerance so that some data could plausibly appear in both. The data models are virtually identical at the moment. Does the extra complexity of adding `Flag` provide sufficient benefit that it is justified>
