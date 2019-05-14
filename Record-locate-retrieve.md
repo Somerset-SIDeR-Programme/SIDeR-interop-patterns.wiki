@@ -55,6 +55,14 @@ Where an organisation is not able to provide a reliable `Coding`, the `text` may
     "text": "This is as much as we know!"
   }
 ````
+
+### Paging of search results
+Endpoints must implement [paging of search results](https://www.hl7.org/fhir/STU3/http.html#paging) so that response size can be constrained.
+
+Endpoints should implement the `_count` parameter so that consumers can indicate the preferred page size for their use case.
+
+Consumers must provide capability for users to retrieve further pages of results so that complete records can be viewed on demand.
+
 ## CapabilityStatement
 Endpoints must support the FHIR REST API [`capabilities`](https://www.hl7.org/fhir/http.html#capabilities) interaction.
 
