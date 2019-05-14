@@ -66,6 +66,10 @@ Endpoints must implement a [Care Connect API Patient search](https://nhsconnect.
 ### Search parameters
 Implementations must:
 - support `identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
+- support `birthdate` parameter
+
+Consumers must:
+- provide both `identifier(nhs-number)` AND `birthdate` when searching so that endpoints can match accurately with internal systems
 
 ### Response
 Clients may assume that if no matching patient is returned from an endpoint, no additional resources (e.g. Encounters) will be available.
