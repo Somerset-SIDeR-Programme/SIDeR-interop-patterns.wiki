@@ -12,7 +12,7 @@
 
 # Security patterns
 * [Query string obfuscation](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/query-string-obfuscation)
-* [Keycloak token](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/keycloak-token)
+* [Single Sign-On](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/Single-Sign-on)
 * [API key](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/api-key)
 * [Audit](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/audit)
 
