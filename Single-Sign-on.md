@@ -2,11 +2,10 @@
 Initial proposal
 
 # Motivation
-Users do not wish to manage and use multiple credentials when navigating data held in disparate systems. At the same time, these systems must only provide
+Users do not wish to manage and use multiple credentials when navigating data held in disparate systems. At the same time, these systems must only provide access to authenticated and authorised users.
 
 # Questions
-None
-
+Inline
 # Implementation
 ## SSO Service
 SIDeR organisations implement SSO server using Keycloak to abstract multiple local solutions e.g. AD.
