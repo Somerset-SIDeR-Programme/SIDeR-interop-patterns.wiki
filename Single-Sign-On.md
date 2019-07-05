@@ -13,6 +13,9 @@ SIDeR organisations implement SSO server using Keycloak to abstract multiple loc
 ## Token
 
 ## Use
+### Client
+How does a client get a token?
+
 ### Url
 The requestor may provide an authentication token within a url:
 
