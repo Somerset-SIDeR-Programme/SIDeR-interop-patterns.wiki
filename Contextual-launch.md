@@ -55,4 +55,4 @@ Launcher is the system determining the context and launching the app
 ## Security
 For production systems:
 - [Query string obfuscation](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/query-string-obfuscation)
-- [API key](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/api-key)
+- [Single Sign-On](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/Single-Sign-on)
