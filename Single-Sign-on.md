@@ -13,8 +13,8 @@ SIDeR organisations implement SSO server using Keycloak to abstract multiple loc
 ## Token
 
 ## Use
-### Contextual launch
-The requestor may provide an authentication token within the url:
+### Url
+The requestor may provide an authentication token within a url:
 
    `https://sider.nhs.uk/fhir/Patient?auth=<server>|<token_b64>`
 
