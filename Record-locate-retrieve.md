@@ -7,15 +7,15 @@ Patient information necessary for care may be held on multiple systems e.g. PAS,
 An application can be configured to query another system so that a user knows whether the system holds relevant information about a specific patient.
 
 # Questions
-- Where information could be held in multiple sources, can we minimise conflicts by agreeing which organisations will share particular data items?
+- Where information could be held in multiple sources, can we minimise conflicts by agreeing which organisations will share particular data items? _Not at present - share all data and user uses judgement. May change this in future._
 
-- Is `Patient.contact` sufficient to represent the contact details of third parties involved with a patient and differentiated by type (e.g. next-of-kin, carer, clinician)? This also allows an organisation to be referenced if necessary (e.g. out of hours contact team).
+- Is `Patient.contact` sufficient to represent the contact details of third parties involved with a patient and differentiated by type (e.g. next-of-kin, carer, clinician)? This also allows an organisation to be referenced if necessary (e.g. out of hours contact team). _Yes - use Patient.contact_
 
-- `MedicationStatement.effective` search could be complex to implement (e.g. does an EPS provide sufficient information to reliably assert that a Patient was using the medication on a particular date?). For our purposes would it be better to limit this to the date when the medication was first used/prescribed? 
+- `MedicationStatement.effective` search could be complex to implement (e.g. does an EPS provide sufficient information to reliably assert that a Patient was using the medication on a particular date?). For our purposes would it be better to limit this to the date when the medication was first used/prescribed? _Yes_
 
-- `Flag` resource is a _warning or notification of some sort presented to the user_. There is an overlap with Condition and AllergyIntolerance so that some data could plausibly appear in both. The data models are virtually identical at the moment. Does the extra complexity of adding `Flag` provide sufficient benefit that it is justified>
+- `Flag` resource is a _warning or notification of some sort presented to the user_. There is an overlap with Condition and AllergyIntolerance so that some data could plausibly appear in both. The data models are virtually identical at the moment. Does the extra complexity of adding `Flag` provide sufficient benefit that it is justified> _Yes_
 
-- Do we need to standardise use of `Encounter.class`, `Encounter.type`? How do we represent Specialty?
+- Do we need to standardise use of `Encounter.class`, `Encounter.type`? How do we represent Specialty? _Unanswered_
 
 - Do we want to use a security tag for restricted or sensitive patients? For example:
 ````
@@ -30,7 +30,7 @@ An application can be configured to query another system so that a user knows wh
 ````
 (see https://www.hl7.org/fhir/STU3/valueset-security-labels.html)
 
-How many organisations would share info for restricted patients? If all are denying patient then not relevant!
+How many organisations would share info for restricted patients? If all are denying patient then not relevant! _All deny so don't need security labelling_
 
 # Implementation
 A standardised approach with a degree of optionality will be adopted to provide flexibility and extensibility for implementers. This flexibility means that additional information is required by the consumer to ensure that information is interpreted in a safe and reliable manner. The server capability statement will be used to describe the behaviour of the system.
