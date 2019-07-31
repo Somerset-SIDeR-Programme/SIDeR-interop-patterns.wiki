@@ -11,6 +11,7 @@ Inline
 SIDeR organisations implement SSO server using Keycloak to abstract multiple local solutions e.g. AD.
 
 ## Token
+Token is a [JWT](https://tools.ietf.org/html/rfc7519).
 
 ## Use
 ### Client
