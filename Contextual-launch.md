@@ -8,7 +8,7 @@ An application can be configured to launch another system within the context of 
 
 For example, a browser launched to the url:
 
-   `https://sider.nhs.uk/app/launch?patient=https://fhir.nhs.uk/Id/nhs-number|4123456789&birthdate=2001-12-25&location=https://fhir.nhs.uk/Id/ods-organization-code|A12345&practitioner=https://sider.nhs.uk/auth|doctor@nhs.net`
+   `https://sider.nhs.uk/app/launch?patient=https://fhir.nhs.uk/Id/nhs-number|4123456789&birthdate=2001-12-25&location=https://fhir.nhs.uk/Id/ods-organization-code|A12345&practitioner=https://sider.nhs.uk/auth|doctor@nhs.net&access_token=<jwt token>`
 
 would open on a screen displaying information for the patient with NHS number `4123456789`, born on 25th Dec 2001 appropriate for `A12345` and `doctor@nhs.net`.
 
@@ -28,6 +28,7 @@ location | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier
 practitioner | [token](https://www.hl7.org/fhir/search.html#token) | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) of the practitioner launching the app 
 exp | [date](https://www.hl7.org/fhir/search.html#date) | Identifies the expiration time on or after which the url MUST NOT be launched. Comparator prefixes (eq, ne, etc) must not be used. Must be a dateTime.
 nbf | [date](https://www.hl7.org/fhir/search.html#date) | Identifies the time before which the url MUST NOT be launched. Comparator prefixes (eq, ne, etc) must not be used. Must be a dateTime.
+access_token | [string](https://www.hl7.org/fhir/search.html#string) | A [JWT](https://tools.ietf.org/html/rfc7519) corresponding to an `access_token` from a supported identity provider (at present only the SIDeR Red Hat SSO test instance is supported).
 
 Implementations must:
 - reject requests where `patient` and `birthdate` parameters are missing or unrecognised
@@ -35,6 +36,7 @@ Implementations must:
 - support `patient` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
 - support `location` parameter where system=`https://fhir.nhs.uk/Id/ods-organization-code`
 - reject requests outside the bounds of the exp and nbf parameters where these are provided. Processing follows the rules for [JWT exp/nbf claims](https://tools.ietf.org/html/rfc7519#section-4.1)
+- reject requests where `access_token` is from an invalid issuer, has expired or fails signature validation.
 
 Implementations may support:
 - `patient` parameter with other systems, subject to local agreement
