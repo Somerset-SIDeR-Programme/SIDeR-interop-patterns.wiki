@@ -1,5 +1,5 @@
 # Maturity
-Initial proposal
+Draft Standard for Trial Use
 
 # Motivation
 Users do not wish to manage and use multiple credentials when navigating data held in disparate systems. At the same time, these systems must only provide access to authenticated and authorised users.
@@ -14,14 +14,18 @@ SIDeR organisations implement SSO server using Keycloak to abstract multiple loc
 
 ## Use
 ### Client
-How does a client get a token?
+A client can retrieve a token via a URL redirect following the [implicit grant](https://developer.okta.com/blog/2018/05/24/what-is-the-oauth2-implicit-grant-type) pattern.
+
+#### Client authentication process: ####
+1) The client checks for existing SSO sessions in the browser. If a session is found, the client will use the corresponding access token to authenticate against external web services (e.g. Warden).
+2) If no session is found, the client presents the user with identity provider options (e.g. login using Black Pear Auth, login using SIDeR).
+3) On selection of an identity provider, the client will redirect the browser to the identity provider's login page. On successful login, the identity provider will redirect the browser back to the client's URL with an access token in the URL. This token will be used to authenticate against external web services.
 
 ### Url
 The requestor may provide an authentication token within a url:
 
-   `https://sider.nhs.uk/fhir/Patient?auth=<server>|<token_b64>`
+   `https://pyrusapps.blackpear.com/esp/#!/launch?access_token=<jwt_token>`
 
-Q: Does token tell us the issuing server?
 
 ### Service endpoint
 The requestor must provide an authentication token in an http header.
