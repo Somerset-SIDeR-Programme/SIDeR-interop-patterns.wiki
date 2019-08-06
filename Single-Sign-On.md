@@ -13,8 +13,8 @@ SIDeR organisations implement SSO server using Keycloak to abstract multiple loc
 ## Token
 Token is a [JWT](https://tools.ietf.org/html/rfc7519).
 
-## Use
-### Client
+## Use Cases:
+### 1) Client (e.g. Web App outside of contextual launch)
 A client can retrieve a token via a URL redirect following the [implicit grant](https://developer.okta.com/blog/2018/05/24/what-is-the-oauth2-implicit-grant-type) pattern.
 
 #### Client authentication process: ####
@@ -22,13 +22,16 @@ A client can retrieve a token via a URL redirect following the [implicit grant](
 2) If no session is found, the client presents the user with identity provider options (e.g. login using Black Pear Auth, login using SIDeR).
 3) On selection of an identity provider, the client will redirect the browser to the identity provider's login page. On successful login, the identity provider will redirect the browser back to the client's URL with an access token in the URL. This token will be used to authenticate against external web services.
 
-### Url
+---
+
+### 2) URL (e.g. Contextual Launch)
 The requestor may provide an authentication token within a url:
 
    `https://pyrusapps.blackpear.com/esp/#!/launch?access_token=<jwt_token>`
 
+---
 
-### Service endpoint
+### 3) Service Endpoint
 The requestor must provide an authentication token in an http header.
 
 - The endpoint must reject any requests without an authentication token.
