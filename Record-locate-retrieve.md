@@ -57,12 +57,42 @@ Where a resource contains a `CodeableConcept`, a `Coding` should be provided inc
     ]
   }
 ````
-Where an organisation is not able to provide a reliable `Coding`, the `text` may be provided:
+Where an organisation is not able to provide a reliable SNOMED-CT code, the `text` should be provided:
 ````
 "code": {
     "text": "This is as much as we know!"
   }
 ````
+Where coded data is available from other systems, this may be included within the `Coding`:
+````
+"code": {
+    "coding": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "{{SCT_CODE}}",
+        "display": "{{SCT_RUBRIC}}"
+      },
+      {
+        "system": "{{ANOTHER_SYSTEM}}",
+        "code": "{{ANOTHER_CODE}}",
+        "display": "{{ANOTHER_RUBRIC}}"
+      }
+    ]
+  }
+```` 
+If no SNOMED-CT code is available, the `text` should be provided:
+````
+"code": {
+    "coding": [
+      {
+        "system": "{{ANOTHER_SYSTEM}}",
+        "code": "{{ANOTHER_CODE}}",
+        "display": "{{ANOTHER_RUBRIC}}"
+      }
+    ],
+    "text": "{{ANOTHER_RUBRIC}}"
+  }
+```` 
 
 ### Paging of search results
 Endpoints must implement [paging of search results](https://www.hl7.org/fhir/STU3/http.html#paging) so that response size can be constrained.
