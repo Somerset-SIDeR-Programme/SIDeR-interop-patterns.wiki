@@ -238,8 +238,9 @@ Implementations must:
 - document the document and data types expected to be returned. (i.e. within their capability statement)
 - initially provide Active Care Plans
 
-## Flag search (under consideration!)
-Endpoints should implement a [FHIR Flag search](https://www.hl7.org/fhir/STU3/flag.html).
+## Flag search
+
+Endpoints should implement a [CareConnect API Flag search](https://nhsconnect.github.io/CareConnectAPI/restfulapis_workflow_flag.html) search so that Active flags can be shared.
 
 It is likely that some Flag resources will also be represented in other resources e.g. AllergyIntolerance, Condition
 
@@ -248,3 +249,24 @@ Implementations must:
 - support `date` parameter.
 - support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`.
 - support `status` parameter with value `active`
+
+### Response
+
+Where a `Flag` is recorded for a patient, this can be returned using a SNOMED-CT code taken from the `http://blackpear.com/STU3/ValueSet/SSCR-Alerts-SnCT` valueset.
+
+A patient with a `Flag` to indicate a condition of Asthma can be shown using:
+
+```json
+"code": {
+    "coding": [
+        {
+            "code": "195967001",
+            "display": "Asthma",
+            "system": "http://snomed.info/sct"
+        }
+    ]
+}
+```
+
+Where flags have bee created for other resources, e.g AllgeryIntollerance for Penicillin, these should also be returned within the search response.
+
