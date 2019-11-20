@@ -252,7 +252,7 @@ Implementations must:
 
 ### Response
 
-Where a `Flag` is recorded for a patient, this should be returned using a SNOMED-CT code taken from the `http://blackpear.com/STU3/ValueSet/SSCR-Alerts-SnCT` valueset if the concept is already represented. If the concept is not represented within this ValueSet then an appropriate SNOMED-CT code should be used or (where no SNOMED-CT code is available) text should be provided. 
+Where a `Flag` is recorded for a patient, this should be returned using a SNOMED-CT code taken from the [SSCR-Alerts-SnCT ValueSet](https://fhir.simplifier.net/SiDERSSCR/ValueSet/SSCR-Alerts-SnCT) if the concept is already represented. If the concept is not represented within this ValueSet then an appropriate SNOMED-CT code should be used or (where no SNOMED-CT code is available) text should be provided. 
 
 A patient with a `Flag` to indicate a condition of Asthma can be shown using:
 
