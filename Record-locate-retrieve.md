@@ -101,6 +101,20 @@ Endpoints should implement the `_count` parameter so that consumers can indicate
 
 Consumers must provide capability for users to retrieve further pages of results so that complete records can be viewed on demand.
 
+### Data currency
+Where an organisation shares data that is not current (e.g. it is taken from a data warehouse populated overnight) it must indicate how current the data are.
+
+The Bundle resource returned by each search operation must include the `meta.lastUpdated` field, for example:
+```
+{
+  "resourceType": "Bundle",
+  "meta": {
+    "lastUpdated": "2020-01-01T12:00.000Z"
+  }
+}
+```
+If `meta.lastUpdated` is not supplied it is assumed that the data are current at time of the request.
+
 ## CapabilityStatement
 Endpoints must support the FHIR REST API [`capabilities`](https://www.hl7.org/fhir/http.html#capabilities) interaction.
 
