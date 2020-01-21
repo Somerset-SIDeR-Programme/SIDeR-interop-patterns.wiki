@@ -14,7 +14,7 @@ A08|Update patient information|X|X|X
 A09|Patient departing - tracking|||
 A10|Patient arriving - tracking|||
 A11|Cancel admit/visit notification|X|X|X
-A12|Cancel transfer||X|X
+A12|Cancel transfer|X|X|X
 A13|Cancel discharge/end visit|X|X|X
 A14|Pending admit|||
 A15|Pending transfer||X|
