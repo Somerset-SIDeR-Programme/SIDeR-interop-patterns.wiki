@@ -34,6 +34,6 @@ The requestor may provide an authentication token within a url:
 ### 3) Service Endpoint
 The requestor must provide an authentication token in an http header.
 
-- The endpoint must reject any requests without an authentication token.
-- The endpoint must reject any requests with an invalid authentication token.
-- The endpoint must reject any requests where the authentication token does not provide authorisation to execute the request.
+- The endpoint must reject any requests without an authentication token (401).
+- The endpoint must reject any requests with an invalid authentication token (401).
+- The endpoint must reject any requests where the authentication token does not provide authorisation to execute the request (403).
