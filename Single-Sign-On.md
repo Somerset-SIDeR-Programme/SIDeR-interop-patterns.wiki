@@ -37,3 +37,4 @@ The requestor must provide an authentication token in an http header.
 - The endpoint must reject any requests without an authentication token (401).
 - The endpoint must reject any requests with an invalid authentication token (401).
 - The endpoint must reject any requests where the authentication token does not provide authorisation to execute the request (403).
+- The token should be provided on the `Authorization` request header i.e. `Authorization: Bearer <jwt_token>`.
