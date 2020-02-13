@@ -18,7 +18,7 @@ Token is a [JWT](https://tools.ietf.org/html/rfc7519).
 A client can retrieve a token via a URL redirect following the [implicit grant](https://developer.okta.com/blog/2018/05/24/what-is-the-oauth2-implicit-grant-type) pattern.
 
 #### Client authentication process: ####
-1) The client checks for existing SSO sessions in the browser. If a session is found, the client will use the corresponding access token to authenticate against external web services (e.g. Warden).
+1) The client checks for existing SSO sessions in the browser. If a session is found, the client will use the corresponding token to authenticate against external web services (e.g. Warden).
 2) If no session is found, the client presents the user with identity provider options (e.g. login using Black Pear Auth, login using SIDeR).
 3) On selection of an identity provider, the client will redirect the browser to the identity provider's login page. On successful login, the identity provider will redirect the browser back to the client's URL with an access token in the URL. This token will be used to authenticate against external web services.
 
