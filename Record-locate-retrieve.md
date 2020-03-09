@@ -115,6 +115,87 @@ The Bundle resource returned by each search operation must include the `meta.las
 ```
 If `meta.lastUpdated` is not supplied it is assumed that the data are current at time of the request.
 
+### Selective Resource Display
+
+
+FHIR Endpoints can optionally add a [Meta tag](http://hl7.org/fhir/stu3/resource-definitions.html#Meta.tag) to individual FHIR resources to specify whether or not the resource should be displayed in the Shared Care Record.
+
+The tag can have one of three values:
+```JSON
+{
+  "system": "https://fhir.blackpear.com/ui/shared-care-record-visibility",
+  "code": "summary",
+  "display": "Display in Summary and Detail View"
+}
+```
+```JSON
+{
+  "system": "https://fhir.blackpear.com/ui/shared-care-record-visibility",
+  "code": "detail",
+  "display": "Display in Detail View"
+}
+```
+```JSON
+{
+  "system": "https://fhir.blackpear.com/ui/shared-care-record-visibility",
+  "code": "none",
+  "display": "Do not Display"
+}
+```
+
+The visibility of the resources will then be determined by the following rules:
+1) A resource with no tag matching the `system` `https://fhir.blackpear.com/display/shared-care-record-visibility` will be displayed in all areas of the Shared Care Record.
+2) A resource with the `summary` code will be displayed in all areas of the Shared Care Record.
+3) A resource with the `detail` code will only be displayed in the per-organisation tabs of the Shared Care Record.
+4) A resource with the `none` code will not be displayed in the Shared Care Record.
+
+e.g.
+```JSON
+{
+  "fullUrl": "https://sider.ydh.nhs.uk/3_0_1/MedicationStatement/11",
+  "resource": {
+    "resourceType": "MedicationStatement",
+    "id": "11",
+    "meta": {
+      "lastUpdated": "2019-03-12T14:14:33.809+00:00",
+      "profile": [
+        "https://fhir.hl7.org.uk/STU3/StructureDefinition/CareConnect-MedicationStatement-1"
+      ],
+      "tag": [
+        {
+          "system": "https://fhir.blackpear.com/ui/shared-care-record-visibility",
+          "code": "detail",
+          "display": "Display in Detail View"
+        }
+      ]
+    },
+    "status": "active",
+    "subject": {
+      "reference": "https://blackpear.com/Patient/1234567890"
+    },
+    "dosage": [
+      {
+        "text": "one in the morning"
+      }
+    ],
+    "contained": [
+      {
+        "resourceType": "Medication",
+        "id": "8",
+        "meta": {
+          "profile": [
+            "https://fhir.hl7.org.uk/STU3/StructureDefinition/CareConnect-Medication-1"
+          ]
+        },
+        "code": {
+          "text": "Furosemide 20mg tablets"
+        }
+      }
+    ]
+  }
+}
+```
+
 ## CapabilityStatement
 Endpoints must support the FHIR REST API [`capabilities`](https://www.hl7.org/fhir/http.html#capabilities) interaction.
 
