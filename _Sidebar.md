@@ -14,8 +14,9 @@
 # Security patterns
 * [Query string obfuscation](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/query-string-obfuscation)
 * [Single Sign-On](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/Single-Sign-On)
-* [API key](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/api-key)
+* [CORS](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/cors)
 * [Audit](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/audit)
+* [API key (deprecated)](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/api-key)
 
 # Use cases
 * [EPaCCs & SPN](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/use-case-epaccs-spn)
