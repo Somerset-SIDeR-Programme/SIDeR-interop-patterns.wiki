@@ -1,5 +1,5 @@
 # Maturity
-Initial proposal
+Deprecated in favour of Keycloak
 
 # Motivation
 All interoperability must be authenticated and authorised so that only relevant information is shared.
