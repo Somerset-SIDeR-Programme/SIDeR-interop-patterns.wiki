@@ -6,3 +6,4 @@ Standard
 
 # Implementation
 When the application makes a request to the FHIR endpoint, a [preflight request](https://developer.mozilla.org/en-US/docs/Glossary/Preflight_request) will be made. This will happen for every call made to the FHIR endpoint, so requests to a FHIR endpoint would, for example, look like:
+```
