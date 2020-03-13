@@ -1,5 +1,5 @@
 # Maturity
-Draft Standard for Trial Use
+Standard
 
 # Motivation
 Patient information necessary for care may be held on multiple systems _e.g._ PAS, EHR and ePaCCS. Users can separately access these systems, but this does not provide best UX. It adds additional workload in managing multiple identities and searching separately for patients. It creates clinical risk should users find the wrong patient or if the workload deters them from accessing information that would influence care.
