@@ -38,7 +38,7 @@ TE: Trailers
 ```
 
 ## Responding to a preflight request
-The response from a preflight request informs the browser whether the request it is attempting to make is supported by the server. The required response headers for the SIDeR applications are:
+The response from a preflight request informs the browser whether the request it is attempting to make is supported by the server. The required response headers for the SIDeR application are:
 [Access-Control-Allow-Origin](https://www.w3.org/TR/cors/#access-control-allow-origin-response-header), [Access-Control-Allow-Methods](https://www.w3.org/TR/cors/#access-control-allow-methods-response-header) and [Access-Control-Allow-Headers](https://www.w3.org/TR/cors/#access-control-allow-headers-response-header).
 
 ### Access-Control-Allow-Origin
@@ -63,10 +63,10 @@ e.g.
 ```
 Access-Control-Allow-Headers Origin, X-Requested-With, Content-Type, Accept, Authorization
 ```
-This example list will allow the SIDeR app to send the required headers to the endpoints.
+This example list is sufficient to allow the SIDeR app to send the required headers to the endpoints.
 
-## Example
-Below is a full example of a set of response headers on an OPTIONS request:
+### Example
+Below is a full example of a set of response headers on an OPTIONS request that would allow the SIDeR app to interact fully with the endpoint:
 ```
 HTTP/2 200 OK
 date: Fri, 13 Mar 2020 11:27:04 GMT
@@ -76,8 +76,20 @@ server: nginx/1.14.1
 x-powered-by: Express
 access-control-allow-origin: pyrusapps.blackpear.com
 access-control-allow-headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
-allow: GET,HEAD
+access-control-allow-methods: GET,HEAD
 ```
 
 ## Responding to non-preflight CORS requests
 When responding to requests using other methods (GET, POST, PUT etc), CORS requires that the `Access-Control-Allow-Origin` header be present, as detailed above. 
+
+### Example
+Below is a full example of a set of response headers on an OPTIONS request that would allow the SIDeR app to interact fully with the endpoint:
+```
+HTTP/2 200 OK
+date: Fri, 13 Mar 2020 11:27:04 GMT
+content-type: text/html; charset=utf-8
+content-length: 8
+server: nginx/1.14.1
+x-powered-by: Express
+access-control-allow-origin: pyrusapps.blackpear.com
+```
