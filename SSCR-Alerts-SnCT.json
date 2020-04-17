@@ -1,0 +1,26 @@
+{
+  "resourceType": "ValueSet",
+  "id": "SSCR-Alerts-SnCT",
+  "url": "http://blackpear.com/STU3/ValueSet/SSCR-Alerts-SnCT",
+  "version": "1.2.0",
+  "name": "SiDER Shared Care Record Alert Types",
+  "status": "draft",
+  "date": "2020-04-17T00:00:00+00:00",
+  "publisher": "Black Pear Software Ltd",
+  "description": "A code from the SNOMED Clinical Terminology UK coding system that describes an alert or a flag that highlights specific information about a patient.",
+  "copyright": "This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "filter": [
+          {
+            "property": "constraint",
+            "op": "=",
+            "value": "(195967001 |Asthmatic| OR 281694009 |Finding of at risk OR 416805005 |At risk of variant Creutzfeldt-Jakob disease OR 734351004 |CPE - Carbapenemase-producing Enterobacteriaceae OR 1064311000000109 |Child protection plan OR 52448006|Dementia OR 707087005|At risk of domestic violence OR 1065701000000100|Infection caused by glycopeptide resistant enterococcus OR 225481000|Abusive behaviour OR 764841000000100|Looked after child OR 495021000000105 | Subject of multi-agency public protection arrangements OR 115329001|MRSA test positive OR 312210001|Infection caused by Panton-Valentine leucocidin producing Staphylococcus aureus OR 401206008|At risk for deliberate self harm OR 735324008|Treatment escalation plan",
+          }
+        ]
+      }
+    ]
+  }
+}
