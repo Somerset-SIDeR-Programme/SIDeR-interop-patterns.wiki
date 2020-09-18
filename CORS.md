@@ -74,7 +74,7 @@ content-type: text/html; charset=utf-8
 content-length: 8
 server: nginx/1.14.1
 x-powered-by: Express
-access-control-allow-origin: pyrusapps.blackpear.com
+access-control-allow-origin: https://pyrusapps.blackpear.com
 access-control-allow-headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
 access-control-allow-methods: GET,HEAD
 ```
@@ -91,5 +91,5 @@ content-type: text/html; charset=utf-8
 content-length: 8
 server: nginx/1.14.1
 x-powered-by: Express
-access-control-allow-origin: pyrusapps.blackpear.com
+access-control-allow-origin: https://pyrusapps.blackpear.com
 ```
