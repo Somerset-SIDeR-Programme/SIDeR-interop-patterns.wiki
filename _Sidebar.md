@@ -17,6 +17,7 @@
 * [CORS](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/cors)
 * [Audit](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/audit)
 * [API key (deprecated)](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/api-key)
+* [Keycloak Implementation Guide](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/Keycloak-Implementation-Guide)
 
 # Use cases
 * [EPaCCs & SPN](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/use-case-epaccs-spn)
