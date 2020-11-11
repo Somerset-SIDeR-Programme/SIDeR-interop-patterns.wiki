@@ -52,7 +52,6 @@ The level and verification that endpoints implement is a decision that each orga
 * Token Signature is valid
 * Token comes from a known issuer
 * Current date/time is between token `nbf` (not before) and `exp` (expiry) date/time
-* ODS Code is allowed to view data
 * Access claim is present and appropriate to the environment; sideraccessdev (dev), sideraccessuat (UAT) or sideraccessprd (Prod)
 * Role within the claim is valid (see RBAC above)
 * Role is appropriate to access the information requested
