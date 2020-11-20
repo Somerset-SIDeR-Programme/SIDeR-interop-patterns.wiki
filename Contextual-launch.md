@@ -28,7 +28,7 @@ location | [token](https://www.hl7.org/fhir/search.html#token) | Yes | The [Iden
 practitioner | [token](https://www.hl7.org/fhir/search.html#token) | No | The [Identifier](https://www.hl7.org/fhir/datatypes.html#Identifier) of the practitioner launching the app 
 exp | [date](https://www.hl7.org/fhir/search.html#date) | No | Identifies the expiration time on or after which the url MUST NOT be launched. Comparator prefixes (eq, ne, etc) must not be used. Must be a dateTime.
 nbf | [date](https://www.hl7.org/fhir/search.html#date) | No | Identifies the time before which the url MUST NOT be launched. Comparator prefixes (eq, ne, etc) must not be used. Must be a dateTime.
-serviceId | [GUID] | No | Identifies the warden serviceId to launch to. This avoids presenting the user with a service picker if they have multiple services assigned to them.
+serviceId | GUID | No | Identifies the warden serviceId to launch to. This avoids presenting the user with a service picker if they have multiple services assigned to them.
 
 Implementations must:
 - reject requests where `patient` and `birthdate` parameters are missing or unrecognised
