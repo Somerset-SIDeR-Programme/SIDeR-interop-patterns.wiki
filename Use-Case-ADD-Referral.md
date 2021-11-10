@@ -6,14 +6,14 @@ Segment ID|Value|YDH|MPH|SomPar
 A01|Admit/visit notification|X|X|X
 A02|Transfer a patient|X|X|X
 A03|Discharge/end visit|X|X|X
-A04|Register a patient|||X
+A04|Register a patient|<sup id="a1">[1](#f1)</sup>||X
 A05|Pre-admit a patient|X||
 A06|Change an outpatient to an inpatient|||
 A07|Change an inpatient to an outpatient|||
 A08|Update patient information|X|X|X
 A09|Patient departing - tracking|||
 A10|Patient arriving - tracking|||
-A11|Cancel admit/visit notification|X|X|X
+A11|Cancel admit/visit notification|X<sup id="a2">[2](#f2)</sup>|X|X
 A12|Cancel transfer|X|X|X
 A13|Cancel discharge/end visit|X|X|X
 A14|Pending admit|||
@@ -64,6 +64,8 @@ A62|Cancel Change Consulting Doctor|||
 
 Ensemble, used by YDH, outputs HL7 messages that adhere to the v2.4 specification.
 
+
+
 # Implementation proposal
 - SIDeR wide agreement on which messages to send
 - SIDeR wide status repository is not in phase 1
@@ -95,4 +97,7 @@ Provider          | Consumer         | Description
 ------------------|------------------|------------
 
  
+<b id="f1">1</b> Trakcare generates an A01, A08, A31, and S14 when arriving a patient, not an A04 [↩](#a1)
+
+<b id="f2">2</b> Trakcare generates A11s only when inpatient arrivals are cancelled, not outpatients [↩](#a1)
  
