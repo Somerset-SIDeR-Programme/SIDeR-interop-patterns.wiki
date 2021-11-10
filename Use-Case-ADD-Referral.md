@@ -6,7 +6,7 @@ Segment ID|Value|YDH|MPH|SomPar
 A01|Admit/visit notification|X|X|X
 A02|Transfer a patient|X|X|X
 A03|Discharge/end visit|X|X|X
-A04|Register a patient|X||X
+A04|Register a patient|||X
 A05|Pre-admit a patient|X||
 A06|Change an outpatient to an inpatient|||
 A07|Change an inpatient to an outpatient|||
