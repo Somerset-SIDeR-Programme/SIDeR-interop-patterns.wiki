@@ -20,7 +20,7 @@ A client can retrieve a token via a URL redirect following the [implicit grant](
 #### Client authentication process: ####
 1) The client checks for existing SSO sessions in the browser. If a session is found, the client will use the corresponding token to authenticate against external web services (e.g. Warden).
 2) a) If no session is found, the client presents the user with identity provider options (e.g. login using Black Pear Auth, login using SIDeR). On selection of an identity provider, the client will redirect the browser to the identity provider's login page.
-   b) If there is an issuer hint in the URL using the `iss` parameter e.g. `https://pyrusapps.blackpear.com/esp/#!/launch?iss=https://sso.tst.nhs.uk/auth/realms/SIDER` and the issuer is recognised by the application, the application will automatically redirect the browser to the identity provider's login page.
+   b) If there is an issuer hint in the URL using the auth-redirect page and the `iss` parameter e.g. `https://pyrusapps.blackpear.com/esp/#!/auth-redirect?iss=https://sso.tst.nhs.uk/auth/realms/SIDER` and the issuer is recognised by the application, the application will automatically redirect the browser to the identity provider's login page.
 3) On successful login, the identity provider will redirect the browser back to the client's URL with an access token in the URL. This token will be used to authenticate against external web services.
 
 ---
