@@ -224,12 +224,35 @@ Patient resource will be decorated with:
 ### Restricted patients
 Organisations may choose to restrict sharing of information to respect client wishes and/or legal status and/or court order. In this case the organisation may:
 - return all information
-- return limited information
+- return limited information.
 - return no information for patient, but signpost
 - report that patient does not exist on their system
 
 Implementations must:
 - document their behaviour with respect to restricted patients (i.e. within their capability statement)
+
+#### Data suppression
+Where data have been suppressed the endpoint may decorate the returned Bundle with an OperationOutcome resource with issue.details.coding identifying the reason for suppression; this is contained in entry with search.mode = outcome [https://hl7.org/fhir/R4B/operationoutcome.html]. For example:
+```
+{
+  "resourceType": "OperationOutcome",
+  "issue": [
+    {
+      "severity": "warning",
+      "code": "suppressed",
+      "details": {
+       "coding": [
+           {
+				"system": "http://snomed.info/sct",
+				"code": "416409005",
+				"display": "Refused consent for upload to local shared electronic record (finding)"
+           }
+         ] 
+      }
+    }
+  ]
+}
+```
 
 ## Encounter search
 Endpoints should implement a [Care Connect API Encounter search](https://nhsconnect.github.io/CareConnectAPI/api_workflow_encounter.html#21-search-parameters) search so that Clinical Encounters data can be shared.
