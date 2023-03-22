@@ -55,6 +55,9 @@ Implementations may support:
 ## Launcher
 Launcher is the system determining the context and launching the app
 
+## Additional Parameters
+- `banner` - adding this to the launch string e.g. `&banner=true` will hide the patient demographics banner. This can be helpful in cases where the session is being launched inside an iframe/parent application and the patient demographics are already displayed.
+
 ## Security
 For production systems:
 - [Query string obfuscation](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/query-string-obfuscation)
