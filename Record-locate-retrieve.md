@@ -370,7 +370,7 @@ Implementations must:
 
 ### Response
 
-Where a `Flag` is recorded for a patient, this should be returned using a SNOMED-CT code taken from the [SSCR-Alerts-SnCT ValueSet](https://raw.githubusercontent.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/master/SSCR-Alerts-SnCT) if the concept is already represented. If the concept is not represented within this ValueSet then an appropriate SNOMED-CT code should be used or (where no SNOMED-CT code is available) text should be provided. 
+Where a `Flag` is recorded for a patient, this should be returned using a SNOMED-CT code taken from a locally agreed set between the providers. The previous [SSCR-Alerts-SnCT ValueSet](https://raw.githubusercontent.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/master/SSCR-Alerts-SnCT) is now deprecated. 
 
 A patient with a `Flag` to indicate a condition of Asthma can be shown using:
 
