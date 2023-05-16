@@ -388,3 +388,12 @@ A patient with a `Flag` to indicate a condition of Asthma can be shown using:
 
 Where flags have been created for other resources, e.g AllergyIntolerance resource describing an allergy to Penicillin, these should also be returned within the search:Flag response so that users with more restricted roles are aware of the information.
 
+## Appointment search
+
+Endpoints should implement a [FHIR STU3 Appointment search](http://hl7.org/fhir/stu3/appointment.html) search so that planned or cancelled encounters can be shared.
+
+### Search parameters
+Implementations must:
+
+### Response
+Bundle of Appointment resources
