@@ -6,6 +6,7 @@
 * [Record location and retrieval](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/record-locate-retrieve)
 * [SSCR FHIR Guidelines](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/SSCR-FHIR-Guidelines)
 * [Resolve local identifier](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/resolve-local-identifier)
+* [Authentication Provider Launch Hint](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/Authentication-Provider-Launch-Hint)
 
 # Architectural patterns
 * [Federated MPI](https://github.com/Somerset-SIDeR-Programme/SIDeR-interop-patterns/wiki/federated-mpi)
