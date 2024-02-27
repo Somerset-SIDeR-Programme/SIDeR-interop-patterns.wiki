@@ -304,6 +304,12 @@ Similarly, a planned episode of care can be shown using the `status`:
 ## MedicationStatement search
 Endpoints should implement a [Care Connect API MedicationStatement search](https://nhsconnect.github.io/CareConnectAPI/api_medication_medicationstatement.html#2-search) search so that Active Medications data can be shared.
 
+### Search parameters
+Implementations must:
+- support `patient.identifier` parameter where system=`https://fhir.nhs.uk/Id/nhs-number`
+- support `status` parameter. For initial use cases only `active` medication is required.
+- support `effective` parameter.
+
 ## MedicationRequest search
 Endpoints should implement a [Care Connect API MedicationRequest search](https://nhsconnect.github.io/CareConnectAPI/api_medication_medicationrequest.html) search so that Active Medications data can be shared.
 
